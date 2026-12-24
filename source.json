@@ -1,0 +1,313 @@
+{
+  "apps" : [
+    {
+      "appPermissions" : {
+        "entitlements" : [
+
+        ],
+        "privacy" : {
+
+        }
+      },
+      "bundleIdentifier" : "local.huami1314\/battlab",
+      "category" : "other",
+      "developerName" : "huami1314",
+      "iconURL" : "https:\/\/raw.githubusercontent.com\/huami1314\/battlab\/main\/Sources\/Assets.xcassets\/AppIcon.appiconset\/icon-1024.png",
+      "localizedDescription" : "手机端电池底层遥测体检，纯只读分析系统日志",
+      "name" : "BattLab",
+      "sourceURL" : "https:\/\/github.com\/huami1314\/battlab",
+      "subtitle" : "手机端电池底层遥测体检，纯只读分析系统日志",
+      "tintColor" : "1F6FEB",
+      "versions" : [
+        {
+          "date" : "2026-12-16T08:41:41Z",
+          "downloadURL" : "https:\/\/github.com\/huami1314\/BattLab\/releases\/download\/v0.1.2\/BattLab_0.1.2.ipa",
+          "localizedDescription" : "BattLab v0.1.2",
+          "sha256" : "cddee2876d40a5f727d708b9cd42a0e19362e26cd66160d4dbcab312c01cca4c",
+          "size" : 269082,
+          "version" : "0.1.2"
+        },
+        {
+          "date" : "2026-12-16T08:34:03Z",
+          "downloadURL" : "https:\/\/github.com\/huami1314\/BattLab\/releases\/download\/v0.1.1\/BattLab_0.1.1.ipa",
+          "localizedDescription" : "BattLab v0.1.1",
+          "sha256" : "bd3b7ffa7d7aa2ff28ad96d7310633cc7db77f8bf49b6bac8fc966e7b27ed37f",
+          "size" : 268676,
+          "version" : "0.1.1"
+        }
+      ]
+    },
+    {
+      "appPermissions" : {
+        "entitlements" : [
+
+        ],
+        "privacy" : {
+
+        }
+      },
+      "bundleIdentifier" : "local.huami1314\/facet",
+      "category" : "other",
+      "developerName" : "huami1314",
+      "iconURL" : "https:\/\/raw.githubusercontent.com\/huami1314\/facet\/main\/Sources\/Assets.xcassets\/AppIcon.appiconset\/AppIcon.png",
+      "localizedDescription" : "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)",
+      "name" : "Facet",
+      "sourceURL" : "https:\/\/github.com\/huami1314\/facet",
+      "subtitle" : "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)",
+      "tintColor" : "1F6FEB",
+      "versions" : [
+        {
+          "date" : "2026-12-20T17:15:54Z",
+          "downloadURL" : "https:\/\/github.com\/huami1314\/Facet\/releases\/download\/v0.2.6\/Facet_0.2.6.ipa",
+          "localizedDescription" : "English | [简体中文](https:\/\/github.com\/huami1314\/Facet\/blob\/main\/CHANGELOG_ZH-CN.md)\n\n### Switch Operation & Verification Guide (PDF)\n\n- **English**: [`Facet_Switches_Verification_Guide_EN.pdf`](https:\/\/github.com\/huami1314\/Facet\/releases\/download\/v0.2.6\/Facet_Switches_Verification_Guide_EN.pdf)\n- **简体中文**: [`Facet_Switches_Verification_Guide_ZH.pdf`](https:\/\/github.com\/huami1314\/Facet\/releases\/download\/v0.2.6\/Facet_Switches_Verification_Guide_ZH.pdf)\n\n### Added\n\n- **AirDrop Permanent “Everyone” Mode** (Tools → AirDrop): removes the 10-minute automatic revert back to “Contacts Only” across all regions (including Mainland China models). Applies immediately without rebooting or respringing, with optional direct “Everyone” switch and one-tap restore.\n- **Apple Watch Cross-Version Pairing** (Tools → Watch Pairing): unlocks `NanoRegistry` compatibility bounds and retired chip-ID restrictions so lower-iOS iPhones can pair newer watchOS watches without updating iOS, and newer iOS can pair older Apple Watch models (existing paired Watch data is preserved).\n- **Liquid Glass Customization** (Tools → Liquid Glass): live preview card; applies on Refresh SpringBoard:\n  - **Hide iOS 27 black drop shadows under clear Liquid Glass**: removes the dark shadows beneath transparent Liquid Glass controls and bars for a cleaner appearance (verify with Home Screen icons set to **Clear** mode).\n  - **Per-surface rim highlight removal**: strip bright specular borders independently on the Dock, folders, widgets, or across all surfaces while keeping glass refraction.\n  - **Surface & app controls**: revert Dock to classic blur, enable flat Home Screen icons, enable Liquid Glass on older-SDK native UIKit\/SwiftUI apps, override developer `Info.plist` Liquid Glass opt-outs, and adjust highlight\/border opacity.\n- **CarPlay Wallpaper Replacement** (Tools → CarPlay Wallpaper): preview Dark and Light CarPlay wallpapers, replace single or batch slots at native dimensions with automatic backups and restore; reconnect CarPlay to apply.\n- **New System Tweaks** (apply on Refresh SpringBoard): **numeric Wi-Fi \/ signal RSSI (`dBm`) in status bar**, **single-tap status bar to open Control Center** (tap left time or right signal\/battery area outside the Dynamic Island pill), **suppress “No SIM Card Installed” alerts**, **allow window resizing for all apps**, skip unlock icon fly-in animation, disable App Switcher snapshots, disable wallpaper parallax, allow notification banners during screen sharing, haptic tap on Raise to Wake, and show internal diagnostic widgets.\n- **Lock Screen Passcode Theme** (#23): import `.passthm` or ZIP archives containing `0–9` key artwork, preview all ten keys, apply at native dimensions with verified backups, save themes locally, and restore original artwork.\n- **Wallet Card Face gallery, text overlay, bulk apply & skin packs** (#41): 50+ built-in card designs across 8 categories, custom text overlay in the crop sheet, bulk apply across all Wallet cards, and `.json` skin pack import\/export.\n- **Batch PNG icon import, Status Bar SIM badges & presets, Settings transfer & AI Organizer options** (#5, #30, #76, #82): batch-import `bundleID.png` icon folders, customize or hide primary\/secondary SIM badge labels (#68), named status bar presets, full settings\/presets JSON export & import, advanced AI Home Organizer API parameters, and backup card artwork thumbnails & full-size preview.\n\n### Improved & Fixed\n\n- **System file write safety hardening**: added strict per-key `SystemStatus.framework` subclass validation and live `STStatusBarData` unarchive verification before writing `StatusBarOverrides.archive`, removed premature file truncation, and added byte-for-byte readback verification with automatic rollback.\n- **Refined per-module activation & `cfprefsd` cache synchronization**: flushes `cfprefsd` before and after preference file writes so Refresh SpringBoard immediately loads updated `.GlobalPreferences` \/ domain keys without reverting them, posts Darwin reload notifications (AirDrop applies immediately, Camera and Safari apply on app relaunch), and shows a floating Apply bar whenever changes are pending.\n- **Fixed iOS 17 \/ 18 `NSFileProviderErrorDomain -1005` on Library grants** (#66, #69, #81).\n- **Fixed custom icons opening `facet.local` in browsers \/ in-app browsers** (#64, #70, #78).\n- **Fixed iOS 16 Wallet photo picker crop sheet (#73), AI Home Organizer folder app retention, and Backups tab reload loop (#50, #72)**, and updated compatibility docs to iOS 27.3 (#55, #59).",
+          "sha256" : "fb7641b3f4991f6e57b71028038d2dbed7369de3f883cabe1bdca7362c3e0978",
+          "size" : 2621336,
+          "version" : "0.2.6"
+        },
+        {
+          "date" : "2026-12-16T08:44:08Z",
+          "downloadURL" : "https:\/\/github.com\/huami1314\/Facet\/releases\/download\/v0.2.5\/Facet_0.2.5.ipa",
+          "localizedDescription" : "English | [简体中文](https:\/\/github.com\/huami1314\/Facet\/blob\/v0.2.5\/CHANGELOG_ZH-CN.md)\n\n### Improved\n\n- **Auto-activate Sandbox Token**: Opening **About → Sandbox Token (blobswap)** now automatically activates and refreshes the transferable sandbox-extension token in the background once per session (without overwriting your clipboard or showing a popup), so you don't need to tap Activate every time you revisit the page.",
+          "sha256" : "c16697ec012288ae296ffea6f661157a5c0ff274eb9c72f4e66cd51a9eea7b6f",
+          "size" : 1621341,
+          "version" : "0.2.5"
+        },
+        {
+          "date" : "2026-12-16T08:26:25Z",
+          "downloadURL" : "https:\/\/github.com\/huami1314\/Facet\/releases\/download\/v0.2.4\/Facet_0.2.4.ipa",
+          "localizedDescription" : "English | [简体中文](https:\/\/github.com\/huami1314\/Facet\/blob\/v0.2.4\/CHANGELOG_ZH-CN.md)\n\n### Added\n\n- **Built-in Activation Helper (Generate & Copy Sandbox Token)**: Facet can now grant and issue transferable read-write sandbox-extension tokens (`Containers\/Data\/Application`, `Media`, `Library`) directly from **About → Sandbox Token (blobswap)** and copy them to the clipboard, so other Bundle IDs (another Facet build or other hotd0g tools) can paste and run without an explicit App ID match.\n\n### Improved\n\n- Clearer XPC \/ Bundle ID mismatch error message guiding users to match the Bundle ID to the signing certificate's App ID or sign via SideStore \/ AltStore \/ LiveContainer \/ a wildcard certificate.\n- Fixed `isUnsandboxed` detection so importing a `\/private\/var\/mobile\/Media` sandbox token can no longer falsely classify a sandboxed build as TrollStore unsandboxed.",
+          "sha256" : "f6abc9b64a8e41369ed8594cc058d26c6ade65da47f6d14949c0b856e48dd16f",
+          "size" : 1620319,
+          "version" : "0.2.4"
+        },
+        {
+          "date" : "2026-12-14T12:46:40Z",
+          "downloadURL" : "https:\/\/github.com\/huami1314\/Facet\/releases\/download\/v0.2.3\/Facet_0.2.3.ipa",
+          "localizedDescription" : "English | [简体中文](https:\/\/github.com\/huami1314\/Facet\/blob\/v0.2.3\/CHANGELOG_ZH-CN.md)\n\n### Added\n\n- **iPhone Duo & iPad adaptive display support**: supports full-screen resizing on unfolded inner displays and all orientations without triggering the unadapted compatibility prompt.\n- **Expanded Camera switches** (automatically filtered by device model and iOS version):\n  - Always-on top indicators: live physical lens aperture, manual focus position, and Dual Capture front PIP indicator.\n  - Practical switches: single shot on self-timer (disables 10-photo burst), preserve all Camera settings, night starburst mitigation, C2PA provenance capture, orientation guide overlay, mute video recording audio, and alternate Camera UI layout.\n  - Advanced overrides: Personal Photographer mode (iOS 27+), plus Smart Framing, Cinematic audio mixing, TrueVideo, and Ultra Wide\/Telephoto Night mode on older models.\n- **Four new System Tweaks groups** (all with in-place backups and one-tap restore):\n  - **Display**: high refresh rate and Variable Refresh Rate (VRR) on external USB-C displays.\n  - **Safari**: unlimited tabs (removes the 500-tab limit) and built-in automatic dark mode for web pages (iOS 27+).\n  - **Clipboard**: disable Universal Clipboard while keeping Handoff, announce all silent background pastes, and play a sound on paste.\n  - **Accessibility**: hide the Back Tap confirmation banner, enhanced percussion\/vocals in Music Haptics, and AssistiveTouch bubble mode.\n\n### Fixed\n\n- Fixed Call Tones silencing failing on iOS 27 devices where `StopDisclosure.caf` is absent or replaced by a directory.\n- Fixed preference backup permission errors when saving System Tweaks or Camera switches on some systems.\n- Fixed \"Dual front & rear video\" resetting after a force restart.",
+          "sha256" : "95b297463ec022dcf064fcc37fe1a230ffc49f8d82deb02b492b0bfd9aa6cebe",
+          "size" : 1597951,
+          "version" : "0.2.3"
+        },
+        {
+          "date" : "2026-12-14T10:12:54Z",
+          "downloadURL" : "https:\/\/github.com\/huami1314\/Facet\/releases\/download\/v0.2.2\/Facet_0.2.2.ipa",
+          "localizedDescription" : "English | [简体中文](https:\/\/github.com\/huami1314\/Facet\/blob\/v0.2.2\/CHANGELOG_ZH-CN.md)\n\n### Fixed\n\n- Since 0.2.0, System Tweaks (and other modules) failed with \"Could not obtain access: NSPOSIXErrorDomain 1\" — the in-place backup folder is hidden, and FileProvider refuses to grant hidden items; the grant now falls back to the `Library` token, which covers it.",
+          "sha256" : "92a8e05e02cac5b0a3f4c38cc7682b830a5793c8bef0989d6f3bb60998083aad",
+          "size" : 1549340,
+          "version" : "0.2.2"
+        },
+        {
+          "date" : "2026-12-14T05:15:38Z",
+          "downloadURL" : "https:\/\/github.com\/huami1314\/Facet\/releases\/download\/v0.2.1\/Facet_0.2.1.ipa",
+          "localizedDescription" : "English | [简体中文](https:\/\/github.com\/huami1314\/Facet\/blob\/v0.2.1\/CHANGELOG_ZH-CN.md)\n\n### Fixed\n\n- Connecting to a self-hosted \/ plain-HTTP (`http:\/\/…`) AI endpoint was blocked by App Transport Security — added an ATS exception to allow non-HTTPS endpoints.",
+          "sha256" : "b1eb648b5f89489ffcbbbfb155f12b880f64d8b23b779f5841e38deba2f0bbdd",
+          "size" : 1545858,
+          "version" : "0.2.1"
+        },
+        {
+          "date" : "2026-12-14T05:00:22Z",
+          "downloadURL" : "https:\/\/github.com\/huami1314\/Facet\/releases\/download\/v0.2.0\/Facet_0.2.0.ipa",
+          "localizedDescription" : "English | [简体中文](https:\/\/github.com\/huami1314\/Facet\/blob\/v0.2.0\/CHANGELOG_ZH-CN.md)\n\n### Added\n\n- **AI Home Organizer**: reads and writes the Home Screen layout directly via `hotd0g` — no pairing, no computer, no VPN tunnel — and applies via a NeoSpring refresh.\n  - Conversational organizing over any OpenAI-compatible endpoint (SSE streaming; works with DeepSeek \/ OpenAI \/ OpenRouter \/ Gemini, etc.) with a customizable style prompt; live reasoning display with a \"Thinking Ns \/ Thought for Ns\" timer, collapsed by default and expandable to the full chain.\n  - Composer uses native iOS 26 Liquid Glass (interactive), expands to a large editor on focus, switches models from a picker, attaches reference images (vision models), and the send button becomes a stop button while generating.\n  - Preview before applying: the chat renders a miniature of the resulting layout plus each folder's contents; nothing is written until you confirm.\n  - When a request can't be met or has several approaches, the AI asks back and offers tappable options (or type your own).\n  - Compact the layout to a target page count: folders, loose apps, and widgets are repacked across the grid, so the page count follows the content.\n  - API-free local actions: sort by name (A–Z \/ Z–A), dissolve folders on selected pages, multiple layout snapshots with one-tap restore.\n  - Before writing, it verifies app and widget conservation and a valid layout structure, backs up in place, and keeps the Dock untouched; any failed check aborts without writing.\n- **In-place backups**: Wallet card face, custom icons, badges, status bar, system tweaks, and call tones now store backups in their system directories, so they're still recognized and restorable after reinstalling Facet.\n\n### Changed\n\n- Home tools are sorted by rendered title width, shortest to longest.\n\n### Fixed\n\n- On devices without iCloud Drive enabled, `hotd0g` couldn't obtain its carrier and failed — it now falls back to the app's own container, so everything works without iCloud Drive.\n- Custom Icons: removing a WebClip on restore failed (\"no access\") — deletion now goes through `hotd0g` instead of the unprivileged file API.",
+          "sha256" : "78b85b3de75d24076e34bdb2699a294112738769378f867a1d09f53ba7da6b9e",
+          "size" : 1544133,
+          "version" : "0.2.0"
+        },
+        {
+          "date" : "2026-12-13T14:09:45Z",
+          "downloadURL" : "https:\/\/github.com\/huami1314\/Facet\/releases\/download\/v0.1.10\/Facet_0.1.10_unsigned.ipa",
+          "localizedDescription" : "## What's New in v0.1.10\n\n- **Sandbox Token (`YangJiiii\/blobswap` compatibility)**: added **About → Sandbox Token (blobswap)** so you can paste and consume sandbox-extension tokens from [YangJiiii\/blobswap](https:\/\/github.com\/YangJiiii\/blobswap) (`hotd0g` activation helper), allowing Facet to run with any custom Bundle ID alongside other `hotd0g` tools on a single explicit-App-ID certificate.\n- Added [YangJiiii\/blobswap](https:\/\/github.com\/YangJiiii\/blobswap) to Credits & README.\n\n### 更新内容\n- **适配 `YangJiiii\/blobswap` 沙盒 Token**：新增「关于 → 沙盒 Token（blobswap）」，支持一键粘贴导入并消费 [YangJiiii\/blobswap](https:\/\/github.com\/YangJiiii\/blobswap)（`hotd0g` 激活助手）导出的沙盒扩展 Token，单显式 App ID 证书下可任意修改 Bundle ID 与其他 `hotd0g` 工具共存。\n- 在「鸣谢与开源许可」及 README 中补充致谢 [YangJiiii\/blobswap](https:\/\/github.com\/YangJiiii\/blobswap)。",
+          "sha256" : "bf798c1b27088a7441c649d470648f307f08895a118c1c726f2936dd4f86bd6d",
+          "size" : 1012536,
+          "version" : "0.1.10"
+        },
+        {
+          "date" : "2026-12-13T10:22:09Z",
+          "downloadURL" : "https:\/\/github.com\/huami1314\/Facet\/releases\/download\/v0.1.9\/Facet_0.1.9_unsigned.ipa",
+          "localizedDescription" : "## What's New in v0.1.9\n\n- **Control Center Widgets (iOS 18+)**: added **Clear Badges & Respring** (configurable for all apps or a single app), **Clear All App Badges**, and **Refresh SpringBoard** buttons.\n- **Shortcuts (App Intents)**: added **Clear Badges & Respring**, **Clear All App Badges**, **Clear App Badge** (pick any single app), and **Refresh SpringBoard** actions.\n- **System Tweaks**: moved **Show seconds in system time (`HH:mm:ss`)** into its own **Date & Time** section and clarified it does not affect the status bar.\n\n### 更新内容\n- **控制中心小组件（iOS 18+）**：新增「清空角标并注销」（支持留空清全部或单独指定单个 App）、「一键清除全部红点角标」与「刷新 SpringBoard」三个按钮。\n- **快捷指令（App Intents）**：新增「清空角标并注销」（支持单个或全部）、「一键清除全部红点角标」、「清除单个应用红点角标」与「刷新 SpringBoard」动作。\n- **系统调整**：将「系统时间显示秒数（`HH:mm:ss`）」移入独立「日期与时间」分组，并注明不含状态栏。",
+          "sha256" : "8b50c9b3d1fa00ce18c3312c7c36dd786a54457813e8a27e675f948563613623",
+          "size" : 995246,
+          "version" : "0.1.9"
+        },
+        {
+          "date" : "2026-12-12T18:50:49Z",
+          "downloadURL" : "https:\/\/github.com\/huami1314\/Facet\/releases\/download\/v0.1.8\/Facet_0.1.8_unsigned.ipa",
+          "localizedDescription" : "## What's New in v0.1.8\n\n- **App Badges**: customize Home Screen red notification badges (any number or text) or clear all badges at once.\n- **Camera**: dedicated Camera tool with verified customer-build switches (Live histogram, Telephoto zoom PIP, Viewfinder pro indicators \/ shutter speed \/ white balance, Dual front & rear video).\n- **System Tweaks**: renamed from SpringBoard Tweaks and added **Show seconds in system time (`HH:mm:ss`)** with force-restart guidance.\n\n### 更新内容\n- **应用红点角标**：支持自定义任意 App 的桌面红点数字或文字，或一键清除全部红点角标。\n- **相机**：独立「相机」入口，提供已验证的原生相机隐藏开关（实时直方图、长焦画中画小窗、取景框专业参数指示器 \/ 快门速度 \/ 白平衡、前后双摄同时录像）。\n- **系统调整**：原「SpringBoard 调整」更名为「系统调整」，新增「系统时间显示秒数（`HH:mm:ss`）」，并优化应用\/还原后的强制重启提示。",
+          "sha256" : "b4bf98999cdb0110232cb706bddc26cf079ccded4d6a78cbb1afb81f0590a900",
+          "size" : 855458,
+          "version" : "0.1.8"
+        }
+      ]
+    },
+    {
+      "appPermissions" : {
+        "entitlements" : [
+
+        ],
+        "privacy" : {
+
+        }
+      },
+      "bundleIdentifier" : "local.vincentgan260\/glassforslabs",
+      "category" : "other",
+      "developerName" : "vincentgan260",
+      "iconURL" : "https:\/\/raw.githubusercontent.com\/vincentgan260\/glassforslabs\/main\/Resources\/Assets.xcassets\/AppIcon.appiconset\/icon-1024.png",
+      "localizedDescription" : "直板也要玻璃｜为直板 iPhone 单独或批量设置微信、QQ、小红书等应用的液态玻璃效果，支持状态检查与设置还原。",
+      "name" : "GlassForSlabs",
+      "sourceURL" : "https:\/\/github.com\/vincentgan260\/glassforslabs",
+      "subtitle" : "直板也要玻璃｜为直板 iPhone 单独或批量设置微信、QQ、小红书等应用的液态玻璃效果，支持状态检查与设置还原。",
+      "tintColor" : "1F6FEB",
+      "versions" : [
+        {
+          "date" : "2026-12-23T07:21:46Z",
+          "downloadURL" : "https:\/\/github.com\/VincentGan260\/GlassForSlabs\/releases\/download\/v2.2\/GlassForSlabs_2.2.ipa",
+          "localizedDescription" : "v2.2 更新日志\n\n新增应用\n· 新增 Facebook：开启系统原生玻璃底栏，作用于当前安装的全部账号。\n· 新增 Instagram：可按账号选择系统原生样式或 Instagram 样式，并支持检查、开启、关闭和还原。\n· 新增 YouTube：开启播放器控制栏、迷你播放器等毛玻璃效果，首页底部导航暂不支持。\n\nTikTok\n· 恢复写入：支持 TikTok 48.3.0，同步底栏开关与启动快照，检查、开启、关闭和还原都可以使用。\n\n问题修复\n· 修复 Instagram 新版配置无法识别的问题，检查、开启、关闭和还原可正常使用。\n· 问题自查更简单：直接说明每一步怎么操作，共享证书导致无法访问时提示把 Bundle ID 改成证书对应的包名。\n· 错误报告更完整：详细检测结果和操作日志统一放进导出的错误报告。\n\n温馨提示：可直接覆盖安装，无需卸载，本机备份会保留。重签时保持默认设置，操作前请先完全退出目标应用。小红书仅支持 iOS 27.1 及以上系统，效果失效后重新开启一次即可。本工具免费开源发布，严禁倒卖。",
+          "sha256" : "67e40555785efcc41fe964d4d1c5571c7539816148827184fff346591a05fc9f",
+          "size" : 8179061,
+          "version" : "2.2"
+        },
+        {
+          "date" : "2026-12-18T07:47:44Z",
+          "downloadURL" : "https:\/\/github.com\/VincentGan260\/GlassForSlabs\/releases\/download\/v2.1.1\/GlassForSlabs_2.1.1.ipa",
+          "localizedDescription" : "v2.1.1 更新日志\n\n小红书\n· 开启前请先断网（打开飞行模式或关闭 Wi‑Fi 与蜂窝数据）并彻底退出小红书；开启后先断网打开确认玻璃出现，再恢复网络。\n· 加强防写回保护：开启前核对小红书版本与配置状态，减少配置被覆盖的情况。\n\n问题修复\n· 修复自查页「签名身份」误报，SideStore 重签安装不再误报异常。\n· 优化连接检测：失败时更快给出结果，减少长时间转圈。\n· 诊断报告补充签名信息，便于排查问题。\n\n温馨提示：若已安装 2.1 可直接覆盖安装，无需卸载，本机备份会保留。重签保持默认设置即可；操作前请先完全退出目标应用。本工具免费开源发布，严禁倒卖。",
+          "sha256" : "3b3d5882ab7f750982b0841b618cb6cc9271bf0311f4b745c4a0d3ac4fd5fb37",
+          "size" : 7873312,
+          "version" : "2.1.1"
+        },
+        {
+          "date" : "2026-12-17T17:05:17Z",
+          "downloadURL" : "https:\/\/github.com\/VincentGan260\/GlassForSlabs\/releases\/download\/v2.1\/GlassForSlabs_2.1.ipa",
+          "localizedDescription" : "## v2.1 更新日志（build 21 · 紧急更新合并发布）\n\n> 本工具以 GPL-3.0-or-later 免费开源发布，**严禁倒卖**、售卖安装包或付费代装；请仅从作者 GitHub 仓库或本人渠道获取。\n\n### 新增应用\n- 新增「企业微信」模块，支持原生 Solarium 玻璃底栏（共支持 11 款应用）。\n\n### 问题修复\n- 修复小红书开启后反而失效的问题；写入通用机型前缀（iPhone \/ iPad \/ iPod），不锁死具体机型。\n- 修复重签后启动白屏 \/ 黑屏问题：默认 IPA 不再包含 App Groups 权限。\n- 修复部分自签安装打开「来源与致谢」「备份与恢复」卡死的问题。\n\n### 新增功能\n- 新增「备份与恢复」：可开启 iCloud 云盘镜像，或导出 \/ 导入 `.zbbackup` 备份包，卸载重装后也能找回备份。\n- 新增「检查更新」：在「关于」页读取 GitHub Release 最新版本，可复制下载链接，或带进度下载 IPA（保存到「文件」App → 我的 iPhone → 直板也要玻璃 → Updates）。IPA 无法直接安装，请用 SideStore 等工具重签后安装。\n- 新增「关于」页软件信息卡片、GitHub 仓库入口与作者酷安主页入口；常见问题与自查、安装指南、利用链切换、诊断日志导出。\n- 升级到本版本后首次启动弹出「新功能」卡片，强调严禁倒卖。\n- TikTok 改为只读检查，不再写入配置，可清理旧版本遗留备份。\n- 优化模块架构与构建流程，新增 CI 编译检查。\n\n详细功能及使用说明请参阅 [README](https:\/\/github.com\/VincentGan260\/GlassForSlabs#readme)。",
+          "sha256" : "19eff49c21c865ad68e1af9270b6aa93e386b5f49aeeccde1c5c66bcea5dbbba",
+          "size" : 7861500,
+          "version" : "2.1"
+        },
+        {
+          "date" : "2026-12-16T12:06:54Z",
+          "downloadURL" : "https:\/\/github.com\/VincentGan260\/GlassForSlabs\/releases\/download\/Release\/GlassForSlabs_2.0.ipa",
+          "localizedDescription" : "##  v2.0 更新日志\r\n\r\n- 支持 10 款应用的液态玻璃效果。\r\n- 支持批量操作、状态检测与配置还原。\r\n- 小红书提供直板优化版与全局版两种模式。\r\n- TikTok 暂未生效，等待后续修复。\r\n\r\n详细功能及使用说明请参阅 [README](https:\/\/github.com\/VincentGan260\/GlassForSlabs#readme)。",
+          "sha256" : "f6d03b55bf69742035b42b4e915c7a41123972aa2214ec73d299e6da1f9173d4",
+          "size" : 15285373,
+          "version" : "Release"
+        }
+      ]
+    },
+    {
+      "appPermissions" : {
+        "entitlements" : [
+
+        ],
+        "privacy" : {
+
+        }
+      },
+      "bundleIdentifier" : "local.huami1314\/wclab",
+      "category" : "other",
+      "developerName" : "huami1314",
+      "iconURL" : "https:\/\/raw.githubusercontent.com\/huami1314\/wclab\/main\/Sources\/Assets.xcassets\/AppIcon.appiconset\/AppIcon.png",
+      "localizedDescription" : "微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱",
+      "name" : "WCLab",
+      "sourceURL" : "https:\/\/github.com\/huami1314\/wclab",
+      "subtitle" : "微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱",
+      "tintColor" : "1F6FEB",
+      "versions" : [
+        {
+          "date" : "2026-12-16T08:43:18Z",
+          "downloadURL" : "https:\/\/github.com\/huami1314\/WCLab\/releases\/download\/v2.0.5\/WCLab_2.0.5.ipa",
+          "localizedDescription" : "- 修复：显式声明非空 `UILaunchScreen` 与 `UIApplicationSceneManifest`，防止部分签名工具重签后偶发全面屏上下黑边问题",
+          "sha256" : "ae1d382f9bdc17d9e963eceb92f25a81b8b1e06cac899828ff07e2ae27fe8c4d",
+          "size" : 1152643,
+          "version" : "2.0.5"
+        },
+        {
+          "date" : "2026-12-16T08:33:55Z",
+          "downloadURL" : "https:\/\/github.com\/huami1314\/WCLab\/releases\/download\/v2.0.4\/WCLab_2.0.4.ipa",
+          "localizedDescription" : "- 新增：关于 → 沙盒里支持粘贴外部沙盒 Token（兼容 Facet \/ blobswap 激活助手），导入后自动持久化并在启动时生效，任意 Bundle ID 侧载均可直接读写微信容器\n- 新增：内置实验特性表更新（通话中进资料页、多人视频水平分屏、来电悬浮卡长昵称换行、收藏多选发送 \/ 实况图、备注页语音输入等）",
+          "sha256" : "12fe08697985e5edf7ca491db641216946dac35a585560e89ab84fd399ecd0bf",
+          "size" : 1152477,
+          "version" : "2.0.4"
+        },
+        {
+          "date" : "2026-12-12T08:55:43Z",
+          "downloadURL" : "https:\/\/github.com\/huami1314\/WCLab\/releases\/download\/v2.0.3\/WCLab_2.0.3.ipa",
+          "localizedDescription" : "- 修复：微信容器检测顺序回到 2.0——先 LaunchServices \/ SpringBoardServices \/ LS 数据库，三条都找不到才去申请容器树逃逸兜底；27.0.1 上 0.23 秒完成，不再卡「检测中」\n- 修复：逃逸探测加了硬预算（2.5 秒）与失败后退避，任何情况下都不会把环境检测挂住",
+          "sha256" : "46a726a023b31ea41ab761ba13cc3b08fc6b6e9166f50505464fd16e60dbc2d5",
+          "size" : 1138249,
+          "version" : "2.0.3"
+        },
+        {
+          "date" : "2026-12-12T08:43:15Z",
+          "downloadURL" : "https:\/\/github.com\/huami1314\/WCLab\/releases\/download\/v2.0.2\/WCLab_2.0.2.ipa",
+          "localizedDescription" : "- 修复：巨魔版（iOS 17）装好后界面点不动——检测环境时不再去连 siriactionsd，巨魔本来就有直接权限\n- 修复：2.0.1 在 iOS 27.0.1 上一直停在「检测中」——逃逸探测的总耗时收敛（连接失败不再每次死等 5 秒，失败即退避），不会再把检测挂住\n- 优化：`\/private\/var\/mobile\/Library` 改走 File Provider 的 `fid=<inode>`（fsgetpath 扫 inode 16），不再用 Photos 穿越（那会在第 5 层掐断连接）",
+          "sha256" : "76313c7eb941fc5d123847f169dba98f9da3182316020b21564b00cb6e20b7eb",
+          "size" : 1136932,
+          "version" : "2.0.2"
+        },
+        {
+          "date" : "2026-12-12T08:17:18Z",
+          "downloadURL" : "https:\/\/github.com\/huami1314\/WCLab\/releases\/download\/v2.0.1\/WCLab_2.0.1.ipa",
+          "localizedDescription" : "- 修复：iOS 27.3 RC 上找不到微信容器",
+          "sha256" : "f15c486fd3a71039568c95bdd80b3f78cae399d91a8e579e8562badf8cd41b6b",
+          "size" : 1136433,
+          "version" : "2.0.1"
+        },
+        {
+          "date" : "2026-12-12T07:46:04Z",
+          "downloadURL" : "https:\/\/github.com\/huami1314\/WCLab\/releases\/download\/v2.0\/WCLab_2.0.ipa",
+          "localizedDescription" : "- 新增：hotd0g 利用链，**无需 App Group**，自签名 \/ 没有 Group 的证书也能读写微信容器\r\n- 调整：侧载支持范围按上游 hotd0g 的说明为 **iOS 15.0 – 27.3 RC**\r\n- 新增：关于页「利用链」切换（hotd0g \/ worse_query），默认 hotd0g。\r\n- 新增：英 \/ 繁 \/ 简 \/ 越 四种语言的 README",
+          "sha256" : "6034381ab94bd948420c967f76286af2a95d8f18c0144f98f4f6d1605b7f3d89",
+          "size" : 1133788,
+          "version" : "2.0"
+        },
+        {
+          "date" : "2026-12-07T12:02:59Z",
+          "downloadURL" : "https:\/\/github.com\/huami1314\/WCLab\/releases\/download\/v1.0.4\/WCLab_1.0.4.ipa",
+          "localizedDescription" : "- 新增：聊天彩蛋，修改已有彩蛋和新建彩蛋的关键词、有效期、掉落图片（支持动图）、数量和动画样式，可一键还原官方配置\n- 优化：换启动图时可以从相册或「文件」选图\n- 修复：iOS 26 上导出格式等选择框指向页面顶部，没有指向点的按钮",
+          "sha256" : "9da81376d5481f2c120b4a04c864bb501f342702a29ef717d3f0ff367b418409",
+          "size" : 993354,
+          "version" : "1.0.4"
+        },
+        {
+          "date" : "2026-12-06T16:31:06Z",
+          "downloadURL" : "https:\/\/github.com\/huami1314\/WCLab\/releases\/download\/v1.0.3\/WCLab_1.0.3.ipa",
+          "localizedDescription" : "- 新增：首页加号菜单排序，拖动调整顺序，可以隐藏不用的项，也可以加入我的二维码、我的收藏、朋友圈、我的相册、支付、表情商店、写笔记、群发助手、面对面建群、雷达加朋友、摇一摇、附近的人、游戏\n- 新增：巨魔版 .tipa，直接读写微信容器、不受系统版本限制，最低 iOS 16\n- 新增：通知铃声替换，列出微信铃声，可试听、换成自选音频、一键还原\n- 新增：启动图替换，预览当前启动图，可换成自选图片、一键还原\n- 新增：首次启动的安装与兼容引导，按安装方式说明支持哪些系统",
+          "sha256" : "63a276dfa463de9d7b4b8a2654d5f9902ffa34701c1e6d5582e0e8890c2d881b",
+          "size" : 835208,
+          "version" : "1.0.3"
+        },
+        {
+          "date" : "2026-12-06T10:03:28Z",
+          "downloadURL" : "https:\/\/github.com\/huami1314\/WCLab\/releases\/download\/v1.0.2\/WCLab_1.0.2.ipa",
+          "localizedDescription" : "- 修复：重装或更新过微信后定位不到账号",
+          "sha256" : "f31da1030f926cbc0b84b0ca4b11893546c767337761e83d073a957fe2232ecb",
+          "size" : 575001,
+          "version" : "1.0.2"
+        },
+        {
+          "date" : "2026-12-06T09:04:53Z",
+          "downloadURL" : "https:\/\/github.com\/huami1314\/WCLab\/releases\/download\/v1.0.0\/WCLab_1.0.0.ipa",
+          "localizedDescription" : "WCLab v1.0.0",
+          "sha256" : "3f10302ffc241a4186da9a159b43c8125252516f9061171f508a9bd217d7d82d",
+          "size" : 561265,
+          "version" : "1.0.0"
+        }
+      ]
+    }
+  ],
+  "description" : "由 Alxa 生成发布：把收录仓库的 GitHub Release 应用整理成 AltStore \/ SideStore 订阅源。",
+  "featuredApps" : [
+    "local.vincentgan260\/glassforslabs",
+    "local.huami1314\/facet",
+    "local.huami1314\/wclab",
+    "local.huami1314\/battlab"
+  ],
+  "headerURL" : "https:\/\/raw.githubusercontent.com\/iLuxb\/Alxa\/main\/source-header.png",
+  "iconURL" : "https:\/\/raw.githubusercontent.com\/iLuxb\/Alxa\/main\/client\/ios\/AltBridge\/Assets.xcassets\/AppIcon.appiconset\/icon-light.png",
+  "identifier" : "app.alxa.local.6bb197f5-e333-4418-b38f-440b62da22a6",
+  "name" : "小白喵整理的",
+  "news" : [
+
+  ],
+  "subtitle" : "由 Alxa 生成发布",
+  "tintColor" : "1F6FEB",
+  "website" : "https:\/\/github.com\/xiaobai-miao\/miao-source"
+}
