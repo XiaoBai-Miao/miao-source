@@ -9,6 +9,43 @@
 
         }
       },
+      "bundleIdentifier" : "local.owngoal-dev\/autorun",
+      "category" : "other",
+      "developerName" : "owngoal-dev",
+      "iconURL" : "https:\/\/github.com\/owngoal-dev.png?size=256",
+      "localizedDescription" : "Keep your everyday apps ready.",
+      "name" : "AutoRun",
+      "sourceURL" : "https:\/\/github.com\/owngoal-dev\/autorun",
+      "subtitle" : "Keep your everyday apps ready.",
+      "tintColor" : "1F6FEB",
+      "versions" : [
+        {
+          "date" : "2026-12-20T00:24:36Z",
+          "downloadURL" : "https:\/\/github.com\/owngoal-dev\/AutoRun\/releases\/download\/v0.3.1\/AutoRunLite_0.3.1-1.ipa",
+          "localizedDescription" : "## New\n\n- **Update checks.** Opening Settings checks GitHub for updates in the background. When a new version is available, tap the version row to open the release page.\n\n## Fixes\n\n- **AutoRun Lite:** Fixed cases where installed apps, app icons, or shortcuts failed to appear on some iOS versions.\n- **AutoRun Lite:** Adding a shortcut on iOS 16–18 now notes that iOS 26 or later is required.\n\n---\n\n## 新功能\n\n- **检查更新。** 打开“设置”会在后台检查 GitHub 上的新版本；有更新时，轻点版本行即可前往发布页面。\n\n## 修复\n\n- **AutoRun Lite：** 修复部分系统版本下已安装应用、应用图标或快捷指令无法显示的问题。\n- **AutoRun Lite：** 在 iOS 16–18 上添加快捷指令时，明确提示需要 iOS 26 或更高版本。",
+          "sha256" : "b716f0e1b358c8a7ce113890f1782f6b6731f2c8c4daf4f66195495c2d80f74e",
+          "size" : 1839081,
+          "version" : "0.3.1"
+        },
+        {
+          "date" : "2026-12-19T03:59:58Z",
+          "downloadURL" : "https:\/\/github.com\/owngoal-dev\/AutoRun\/releases\/download\/v0.3.0\/AutoRunLite_0.3.0-1.ipa",
+          "localizedDescription" : "AutoRun 0.3.0 is available in 14 more languages, asks you to unlock a device with a passcode instead of giving up, and opens Settings with a new About section. Here’s what’s new since 0.2.6.\n\n## New\n\n- **14 more languages.** AutoRun now also speaks Arabic, French, German, Indonesian, Italian, Japanese, Korean, Portuguese, Russian, Spanish, Thai, Traditional Chinese, Turkish and Vietnamese.\n- **Unlock when it’s needed.** If your device has a passcode and is still locked when a step opens an app or runs a shortcut, AutoRun brings up the unlock screen and waits for you. Before, these steps failed right away. If you don’t unlock in time, the step fails and asks you to unlock and try again. Open URL steps still need the device unlocked.\n- **About.** Settings now starts with an About section: the version, @82Flex on Twitter, AutoRun on GitHub, and Acknowledgements & Licenses.\n\n## Improvements\n\n- Startup from the widget is more reliable when you restart again soon after the last restart.\n- App icons load in the background, so your steps and the app list scroll smoothly. An app without an icon shows its first letter instead of a blank tile.\n\n## AutoRun Lite\n\nAutoRun 0.3.0 is also the first release of AutoRun Lite. AutoRun Lite is a free edition of AutoRun for devices without TrollStore.\n\n|  | AutoRun | AutoRun Lite |\n| --- | --- | --- |\n| Price | Paid, on Havoc | Free |\n| iOS | 14.0 to 17.0 | 16.4 to 27.x |\n| Install | TrollStore | Sign it with your own developer certificate. The provisioning profile must include a valid App Group. |\n| Autostart | VoIP, Hotspot Helper and the widget | iOS 16, 17 and 18: the widget<br>iOS 26 and 27: the widget and VoIP |\n| Startup items | Open apps and URLs, run shortcuts, pause | Same |\n| Keep Alive | ✓ | ✓ |\n| Auto Jailbreak | ✓ | ✓ |\n| Restart Device and Restart Userspace | ✓ | – |\n| Manage Hotspot Helper | ✓ | – |\n\n---\n\nAutoRun 0.3.0 新增 14 种语言，设备有密码且未解锁时会请你解锁而不是直接放弃，设置页开头新增“关于”区域。以下是 0.2.6 以来的更新。\n\n## 新功能\n\n- **新增 14 种语言。** 新增阿拉伯语、法语、德语、印度尼西亚语、意大利语、日语、韩语、葡萄牙语、俄语、西班牙语、泰语、繁体中文、土耳其语和越南语。\n- **需要时请你解锁。** 设备设有密码且仍处于锁定状态时，打开 App 或运行快捷指令的步骤会调出解锁界面并等你解锁；以前这些步骤会直接失败。没有及时解锁时，该步骤失败并提示你解锁后重试。打开 URL 的步骤仍需设备已解锁。\n- **关于。** 设置页开头新增“关于”区域：版本号、Twitter @82Flex、GitHub 上的 AutoRun，以及“致谢与许可证”。\n\n## 改进\n\n- 上次重启后不久再次重启时，通过小组件自启更可靠。\n- App 图标在后台加载，步骤列表和 App 列表滚动更流畅。找不到图标的 App 显示名称首字，不再是空白方块。\n\n## AutoRun Lite\n\nAutoRun 0.3.0 同时首次发布 AutoRun Lite。AutoRun Lite 是 AutoRun 面向没有巨魔的设备的免费版本。\n\n|  | AutoRun | AutoRun Lite |\n| --- | --- | --- |\n| 价格 | 付费，在 Havoc 购买 | 免费 |\n| iOS | 14.0 至 17.0 | 16.4 至 27.x |\n| 安装 | 巨魔 | 用你自己的开发者证书签名，描述文件中须包含有效的 App Group |\n| 自启动 | VoIP、Hotspot Helper 和小组件 | iOS 16、17、18：小组件<br>iOS 26、27：小组件和 VoIP |\n| 启动项 | 打开 App 和 URL、运行快捷指令、暂停 | 相同 |\n| 保活 | ✓ | ✓ |\n| 自动越狱 | ✓ | ✓ |\n| 重启设备、重启用户空间 | ✓ | – |\n| 管理 Hotspot Helper | ✓ | – |",
+          "sha256" : "97a82561709d39ed38f01dbade7f76b94814d2e9664572f342e830c28c0ead85",
+          "size" : 1835036,
+          "version" : "0.3.0"
+        }
+      ]
+    },
+    {
+      "appPermissions" : {
+        "entitlements" : [
+
+        ],
+        "privacy" : {
+
+        }
+      },
       "bundleIdentifier" : "local.huami1314\/battlab",
       "category" : "other",
       "developerName" : "huami1314",
