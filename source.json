@@ -9,6 +9,34 @@
 
         }
       },
+      "bundleIdentifier" : "local.iluxb\/alxa",
+      "category" : "developer",
+      "developerName" : "iLuxb",
+      "iconURL" : "https:\/\/raw.githubusercontent.com\/iLuxb\/Alxa\/main\/client\/ios\/AltBridge\/Assets.xcassets\/AppIcon.appiconset\/icon-light.png",
+      "localizedDescription" : "iOS 应用源商店：订阅别人的源逛商店，追踪 GitHub Release 更新。",
+      "name" : "Alxa",
+      "sourceURL" : "https:\/\/github.com\/iLuxb\/Alxa",
+      "subtitle" : "iOS 应用源商店：订阅别人的源逛商店，追踪 GitHub Release 更新。",
+      "tintColor" : "1F6FEB",
+      "versions" : [
+        {
+          "date" : "2026-12-25T11:24:42Z",
+          "downloadURL" : "https:\/\/github.com\/iLuxb\/Alxa\/releases\/latest\/download\/Alxa.ipa",
+          "localizedDescription" : "修复深色模式桌面图标：AppIcon 改为 Xcode 标准 universal 单尺寸格式，深色\/着色变体真正编入 Assets.car；移除盖住资源目录的浅色散文件图标引用。",
+          "size" : 1019275,
+          "version" : "2.13.4"
+        }
+      ]
+    },
+    {
+      "appPermissions" : {
+        "entitlements" : [
+
+        ],
+        "privacy" : {
+
+        }
+      },
       "bundleIdentifier" : "local.owngoal-dev\/autorun",
       "category" : "other",
       "developerName" : "owngoal-dev",
@@ -580,10 +608,10 @@
   "description" : "由 Alxa 生成发布：把收录仓库的 GitHub Release 应用整理成 AltStore \/ SideStore 订阅源。",
   "featuredApps" : [
     "local.kolbicz\/wqfiles",
+    "local.iluxb\/alxa",
     "local.kianuni\/erosion-cn",
     "local.yangjiiii\/blobswap",
-    "local.vincentgan260\/glassforslabs",
-    "local.huami1314\/facet"
+    "local.vincentgan260\/glassforslabs"
   ],
   "headerURL" : "https:\/\/raw.githubusercontent.com\/iLuxb\/Alxa\/main\/source-header.png",
   "iconURL" : "https:\/\/raw.githubusercontent.com\/iLuxb\/Alxa\/main\/client\/ios\/AltBridge\/Assets.xcassets\/AppIcon.appiconset\/icon-light.png",
