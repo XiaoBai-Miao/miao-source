@@ -46,6 +46,51 @@
 
         }
       },
+      "bundleIdentifier" : "local.yangjiiii\/blobswap",
+      "category" : "other",
+      "developerName" : "yangjiiii",
+      "iconURL" : "https:\/\/github.com\/yangjiiii.png?size=256",
+      "localizedDescription" : "iOS 17.0-27.3 sandbox escape!",
+      "name" : "blobswap",
+      "sourceURL" : "https:\/\/github.com\/yangjiiii\/blobswap",
+      "subtitle" : "iOS 17.0-27.3 sandbox escape!",
+      "tintColor" : "1F6FEB",
+      "versions" : [
+        {
+          "date" : "2026-12-23T14:11:35Z",
+          "downloadURL" : "https:\/\/github.com\/YangJiiii\/blobswap\/releases\/download\/v1.2\/hotd0g-unsigned-5514faf.ipa",
+          "localizedDescription" : "Unsigned helper IPA. Import into a signer (Esign\/Sideloadly\/etc.), change the bundle ID to match your provisioning profile, and sign with your own certificate.\n\n- Bundle ID: `com.yangjiii.hotd0g`\n- Minimum iOS: 16.0\n- UI localized in English \/ 简体中文 \/ Tiếng Việt\n- Activation screen shows per-requirement status (signing bundle match, Siri entitlement, iCloud Drive, iOS 16+)\n\nSHA-256: `5a914b41e66820283dee9c1833796dcd782c3e464f5f7ecc418fc3d587b9ac94`",
+          "sha256" : "5a914b41e66820283dee9c1833796dcd782c3e464f5f7ecc418fc3d587b9ac94",
+          "size" : 87031,
+          "version" : "1.2"
+        },
+        {
+          "date" : "2026-12-13T12:46:10Z",
+          "downloadURL" : "https:\/\/github.com\/YangJiiii\/blobswap\/releases\/download\/v1.1\/hotd0g-unsigned-bc7e7de.ipa",
+          "localizedDescription" : "Updated hotd0g activation helper.\n\n- Default SwiftUI interface\n- Active flow for the supported sandbox roots\n- Unsigned IPA for ESign\n- Target app may use a different bundle identifier from the helper",
+          "sha256" : "da41321dcc019cb3ac54cc9651ea304ae15779d36fa0d77b77d0eab431c25940",
+          "size" : 62408,
+          "version" : "1.1"
+        },
+        {
+          "date" : "2026-12-12T04:13:53Z",
+          "downloadURL" : "https:\/\/github.com\/YangJiiii\/blobswap\/releases\/download\/v1.0\/blobswap.ipa",
+          "localizedDescription" : "## blobswap v1.0\n\niOS sandbox escape PoC (iOS 17.0–27.3).\n\n### Download\n- `blobswap.ipa` — unsigned IPA, sign with your own certificate via Esign\n\n### Requirements\n- A signing certificate with `com.apple.developer.siri` entitlement\n- Free Apple Developer certificates will **NOT** work\n\n### What's new\n- In-app logging UI — see detailed exploit output directly in the app\n- Background thread execution — UI stays responsive during exploit\n- Comprehensive signing and troubleshooting guide in README\n\nSee [README](..\/..\/blob\/main\/README.md) for full setup instructions.",
+          "sha256" : "093640b119d313c4ea1f78b1766dfa8421355a740a19398b3c4a45fa32b5a8b1",
+          "size" : 74385,
+          "version" : "1.0"
+        }
+      ]
+    },
+    {
+      "appPermissions" : {
+        "entitlements" : [
+
+        ],
+        "privacy" : {
+
+        }
+      },
       "bundleIdentifier" : "local.kianuni\/erosion-cn",
       "category" : "other",
       "developerName" : "kianuni",
@@ -499,9 +544,9 @@
   "featuredApps" : [
     "local.kolbicz\/wqfiles",
     "local.kianuni\/erosion-cn",
+    "local.yangjiiii\/blobswap",
     "local.vincentgan260\/glassforslabs",
-    "local.huami1314\/facet",
-    "local.huami1314\/wclab"
+    "local.huami1314\/facet"
   ],
   "headerURL" : "https:\/\/raw.githubusercontent.com\/iLuxb\/Alxa\/main\/source-header.png",
   "iconURL" : "https:\/\/raw.githubusercontent.com\/iLuxb\/Alxa\/main\/client\/ios\/AltBridge\/Assets.xcassets\/AppIcon.appiconset\/icon-light.png",
