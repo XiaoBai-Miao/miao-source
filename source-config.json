@@ -1,7 +1,10 @@
 {
   "configVersion" : 1,
   "curated" : [
-
+    {
+      "bundleIdentifier" : "io.nekohasekai.swipt",
+      "sourceURL" : "https:\/\/raw.githubusercontent.com\/bebound\/AltGallery\/refs\/heads\/master\/all-apps.json"
+    }
   ],
   "description" : "由 Alxa 生成发布：把收录仓库的 GitHub Release 应用整理成 AltStore \/ SideStore 订阅源。",
   "headerURL" : "https:\/\/raw.githubusercontent.com\/iLuxb\/Alxa\/main\/source-header.png",
@@ -18,7 +21,8 @@
     "yangjiiii\/blobswap",
     "owngoal-dev\/autorun",
     "iLuxb\/Alxa",
-    "huami1314\/gestaltx"
+    "huami1314\/gestaltx",
+    "123huaiyy\/livecontainer-ultimate"
   ],
   "subtitle" : "由 Alxa 生成发布",
   "tintColor" : "1F6FEB",
