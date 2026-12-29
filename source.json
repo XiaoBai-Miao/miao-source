@@ -268,6 +268,22 @@
       "tintColor" : "1F6FEB",
       "versions" : [
         {
+          "date" : "2026-12-29T18:09:42Z",
+          "downloadURL" : "https:\/\/github.com\/huami1314\/Facet\/releases\/download\/v0.4.5\/Facet_0.4.5.ipa",
+          "localizedDescription" : "English | [简体中文](https:\/\/github.com\/huami1314\/Facet\/blob\/v0.4.5\/CHANGELOG_ZH-CN.md)\n\nSupports iOS\/iPadOS 27.0–27.2.1.\n\n### Added\n\n- Lock Screen clock font: import any font to restyle the Lock Screen clock digits, with adjustable size and spacing and a live preview.",
+          "sha256" : "b52af33f8980b2138bc0c3aee902b8ee2f71934b77ed73f63bcc8fd2e861d2e0",
+          "size" : 4176267,
+          "version" : "0.4.5"
+        },
+        {
+          "date" : "2026-12-29T13:35:18Z",
+          "downloadURL" : "https:\/\/github.com\/huami1314\/Facet\/releases\/download\/v0.4.4\/Facet_0.4.4.ipa",
+          "localizedDescription" : "English | [简体中文](https:\/\/github.com\/huami1314\/Facet\/blob\/v0.4.4\/CHANGELOG_ZH-CN.md)\n\nSupports iOS\/iPadOS 27.0–27.2.1.\n\n### Fixed\n\n- Fixed the A18 \/ M5 (iPhone 16 series) devices being unsupported.\n- Fixed SpringBoard becoming laggy after using the status-bar clock seconds.\n\n### Changed\n\n- App icon changes now batch — change several apps, then refresh the Home Screen once.",
+          "sha256" : "bddef0a6785af752c595d9c4646443d2351c7387ed140898be46e4db6f6ff605",
+          "size" : 4107636,
+          "version" : "0.4.4"
+        },
+        {
           "date" : "2026-12-29T10:08:10Z",
           "downloadURL" : "https:\/\/github.com\/huami1314\/Facet\/releases\/download\/v0.4.3\/Facet_0.4.3.ipa",
           "localizedDescription" : "English | [简体中文](https:\/\/github.com\/huami1314\/Facet\/blob\/v0.4.3\/CHANGELOG_ZH-CN.md)\n\nSupports iOS\/iPadOS 27.0–27.2.1.\n\n### Added\n\n- **Status bar clock seconds**: when the time format includes seconds, the clock now ticks live every second instead of only updating each minute.\n- **Custom path replacement (advanced)**: in System Font, replace the font at any system path you specify with a font you pick.\n- **Auto target on import**: importing a Chinese font now auto-selects the Chinese target, so a Chinese font no longer looks \"too large\" on the English slot.\n- **Sort apps by icon color**: a new Home Organizer option that arranges apps into a color order.\n\n### Fixed\n\n- Fixed initialization, file access, and \"Apply\" failing\/crashing on more device models, so applying changes now works on those devices.\n- Fixed importing fonts from files other apps provide.\n- Removed an incorrect signing\/Bundle ID warning that could appear even when everything was working.\n- Various stability fixes.",
@@ -330,22 +346,6 @@
           "sha256" : "95b297463ec022dcf064fcc37fe1a230ffc49f8d82deb02b492b0bfd9aa6cebe",
           "size" : 1597951,
           "version" : "0.2.3"
-        },
-        {
-          "date" : "2026-12-14T10:12:54Z",
-          "downloadURL" : "https:\/\/github.com\/huami1314\/Facet\/releases\/download\/v0.2.2\/Facet_0.2.2.ipa",
-          "localizedDescription" : "English | [简体中文](https:\/\/github.com\/huami1314\/Facet\/blob\/v0.2.2\/CHANGELOG_ZH-CN.md)\n\n### Fixed\n\n- Since 0.2.0, System Tweaks (and other modules) failed with \"Could not obtain access: NSPOSIXErrorDomain 1\" — the in-place backup folder is hidden, and FileProvider refuses to grant hidden items; the grant now falls back to the `Library` token, which covers it.",
-          "sha256" : "92a8e05e02cac5b0a3f4c38cc7682b830a5793c8bef0989d6f3bb60998083aad",
-          "size" : 1549340,
-          "version" : "0.2.2"
-        },
-        {
-          "date" : "2026-12-14T05:15:38Z",
-          "downloadURL" : "https:\/\/github.com\/huami1314\/Facet\/releases\/download\/v0.2.1\/Facet_0.2.1.ipa",
-          "localizedDescription" : "English | [简体中文](https:\/\/github.com\/huami1314\/Facet\/blob\/v0.2.1\/CHANGELOG_ZH-CN.md)\n\n### Fixed\n\n- Connecting to a self-hosted \/ plain-HTTP (`http:\/\/…`) AI endpoint was blocked by App Transport Security — added an ATS exception to allow non-HTTPS endpoints.",
-          "sha256" : "b1eb648b5f89489ffcbbbfb155f12b880f64d8b23b779f5841e38deba2f0bbdd",
-          "size" : 1545858,
-          "version" : "0.2.1"
         }
       ]
     },
@@ -470,6 +470,14 @@
       "tintColor" : "1F6FEB",
       "versions" : [
         {
+          "date" : "2026-12-29T15:52:57Z",
+          "downloadURL" : "https:\/\/github.com\/VincentGan260\/GlassForSlabs\/releases\/download\/v2.3\/GlassForSlabs_2.3.ipa",
+          "localizedDescription" : "v2.3 更新日志\n\n新增应用\n· 新增腾讯视频：可开启系统原生玻璃底栏，界面适配问题较多，请谨慎开启。\n\nX\n· 适配 X 12.53，按账号开启七项液态玻璃效果；官方高光入口已开放，高光本身默认关闭，可在 X 的「设置和隐私 → 外观」中开启。\n\nTikTok\n· 支持亚太版：全球版和亚太版都可以检查、开启、关闭和还原底栏液态玻璃。\n\n温馨提示：操作前请先完全退出目标应用；重签时保持默认设置即可。本工具免费开源发布，严禁倒卖。",
+          "sha256" : "d320e5bd6860ff8a861089d96de70323dd4fce5bcf5229fe40fa210f2c05c840",
+          "size" : 8333160,
+          "version" : "2.3"
+        },
+        {
           "date" : "2026-12-23T07:21:46Z",
           "downloadURL" : "https:\/\/github.com\/VincentGan260\/GlassForSlabs\/releases\/download\/v2.2\/GlassForSlabs_2.2.ipa",
           "localizedDescription" : "v2.2 更新日志\n\n新增应用\n· 新增 Facebook：开启系统原生玻璃底栏，作用于当前安装的全部账号。\n· 新增 Instagram：可按账号选择系统原生样式或 Instagram 样式，并支持检查、开启、关闭和还原。\n· 新增 YouTube：开启播放器控制栏、迷你播放器等毛玻璃效果，首页底部导航暂不支持。\n\nTikTok\n· 恢复写入：支持 TikTok 48.3.0，同步底栏开关与启动快照，检查、开启、关闭和还原都可以使用。\n\n问题修复\n· 修复 Instagram 新版配置无法识别的问题，检查、开启、关闭和还原可正常使用。\n· 问题自查更简单：直接说明每一步怎么操作，共享证书导致无法访问时提示把 Bundle ID 改成证书对应的包名。\n· 错误报告更完整：详细检测结果和操作日志统一放进导出的错误报告。\n\n温馨提示：可直接覆盖安装，无需卸载，本机备份会保留。重签时保持默认设置，操作前请先完全退出目标应用。小红书仅支持 iOS 27.1 及以上系统，效果失效后重新开启一次即可。本工具免费开源发布，严禁倒卖。",
@@ -500,6 +508,151 @@
           "sha256" : "f6d03b55bf69742035b42b4e915c7a41123972aa2214ec73d299e6da1f9173d4",
           "size" : 15285373,
           "version" : "Release"
+        }
+      ]
+    },
+    {
+      "appPermissions" : {
+        "entitlements" : [
+
+        ],
+        "privacy" : {
+
+        }
+      },
+      "bundleIdentifier" : "local.123huaiyy\/livecontainer-ultimate",
+      "category" : "other",
+      "developerName" : "123huaiyy",
+      "iconURL" : "https:\/\/raw.githubusercontent.com\/123huaiyy\/livecontainer-ultimate\/main\/LiveContainer\/Resources\/Assets.xcassets\/AppIcon.appiconset\/AppIcon1024.png",
+      "localizedDescription" : "LiveContainer 3.8.14 + 补丁版 SideStore 0.7.0 + 内置 StikDebug 3.2.2 \/ StikJIT 2.0.1 三合一增强版（系统游戏模式、三项内存权限保留、本机无线自配对、零额外 App ID）",
+      "name" : "LiveContainer-Ultimate",
+      "sourceURL" : "https:\/\/github.com\/123huaiyy\/livecontainer-ultimate",
+      "subtitle" : "LiveContainer 3.8.14 + 补丁版 SideStore 0.7.0 + 内置 StikDebug 3.2.2 \/ StikJIT 2.0.1 三合一增强版（系统游戏模式、三项内存权限保留、本机无线自配对、零额外 App ID）",
+      "tintColor" : "1F6FEB",
+      "versions" : [
+        {
+          "date" : "2026-12-29T18:54:56Z",
+          "downloadURL" : "https:\/\/github.com\/123huaiyy\/LiveContainer-Ultimate\/releases\/download\/v3.8.18.4-ultimate\/LiveContainer-SideStore-3.8.18-Ultimate-ThemeMod.ipa",
+          "localizedDescription" : "- 修复「向 LC 注入模块」与 Add-ons 冲突导致部分模块失效、LCModHub 悬浮球不显示的问题，兼容原来的模块目录。\n- 改进 dylib 和 framework 导入及签名，安装失败时显示具体原因。\n- 美化版新增「跟随系统外观」，可分别选择浅色和深色主题。\n- 原版应用页可在「设置 → 界面」开启经典横排，默认保留网格。",
+          "sha256" : "5228007cd6b9f1275cc91179246bb3f3a15b414d5784514c226141be27b78e93",
+          "size" : 89944698,
+          "version" : "3.8.18.4-ultimate"
+        },
+        {
+          "date" : "2026-12-28T09:42:31Z",
+          "downloadURL" : "https:\/\/github.com\/123huaiyy\/LiveContainer-Ultimate\/releases\/download\/v3.8.18.3-ultimate\/LiveContainer-SideStore-3.8.18-Ultimate-ThemeMod.ipa",
+          "localizedDescription" : "修复了登录问题",
+          "sha256" : "59fe075eb3f4a8a349620fd7fcde558060947de17d40d9bc101f1b930ba50732",
+          "size" : 90045478,
+          "version" : "3.8.18.3-ultimate"
+        },
+        {
+          "date" : "2026-12-16T04:47:17Z",
+          "downloadURL" : "https:\/\/github.com\/123huaiyy\/LiveContainer-Ultimate\/releases\/download\/v3.8.15.6-ultimate\/LiveContainer-SideStore-3.8.15-Ultimate-ThemeMod.ipa",
+          "localizedDescription" : "- **更新内置 [`LCAnimeTheme v1.4.4`](https:\/\/github.com\/123huaiyy\/LCAnimeTheme\/releases\/tag\/v1.4.4)**（`Ultimate-ThemeMod`）：\n  - 修复横屏下布局切换被覆盖的问题，支持横屏布局策略选择；新增横幅磁贴、聚合文件夹、精选混合桌面共 9 种布局，支持背景图裁剪与图标圆角规范化。\n  - 同步 iOS 26 底部\/顶部液态玻璃明暗及主题色调、修复设置开关色彩、搜索框文字截断与聚合文件夹点击问题；ThemeMod 下隐藏原版重复「App」大标题与搜索框。\n- **更新内置 [`LCQuickSwitcher v1.1.0`](https:\/\/github.com\/123huaiyy\/LCQuickSwitcher\/releases\/tag\/v1.1.0)**（`Ultimate-ThemeMod`）：\n  - 新增双指长按（0.35s）与三指轻点手势，支持悬浮球面板内直接切换触发方式、大小与默认显隐，修复旧版呼出卡顿并移除 `makeKeyAndVisible` 抢焦点。\n- **内置 StikDebug 3.3.0 返回键修复**（双版本均包含）：\n  - 恢复像 SideStore 一致的左上角导航栏 `escape` 返回按钮，避开与 StikDebug 原有左上角按钮重叠导致的同触闪退。",
+          "sha256" : "03ca14174c8918fef455dad1dbccdd195491a6e58e4ca023bb381e969b620a95",
+          "size" : 85002782,
+          "version" : "3.8.15.6-ultimate"
+        },
+        {
+          "date" : "2026-12-14T14:20:51Z",
+          "downloadURL" : "https:\/\/github.com\/123huaiyy\/LiveContainer-Ultimate\/releases\/download\/v3.8.15.5-ultimate\/LiveContainer-SideStore-3.8.15-Ultimate-ThemeMod.ipa",
+          "localizedDescription" : "- **Ultimate-ThemeMod 新增内置 [`LCQuickSwitcher v1.0.0`](https:\/\/github.com\/123huaiyy\/LCQuickSwitcher\/releases\/tag\/v1.0.0) 应用内悬浮切换器**：\n  - 运行客体应用、内置 SideStore 或 StikDebug 时默认隐藏，双指双击屏幕显示或隐藏悬浮球。\n  - 展开后可切换其他已安装应用、内置 SideStore \/ StikDebug，或返回 LiveContainer 主界面（兼容单任务与多任务 `LiveProcess` 模式）。\n  - 可在「设置 → 内置主题与 Mod 模块」中控制开关与触发手势。\n- **Ultimate 原版保持不变**：不添加 `LCQuickSwitcher` 模块与相关设置入口。\n- 保留内置 StikDebug 3.3.0、后台保活开关、21 种界面语言与 `LCAnimeTheme v1.4.3` \/ `LCModHub v1.6.3`。",
+          "sha256" : "e61e4f699b76303119d401688f04a07857c339b9f748e5bf61841b065298a710",
+          "size" : 84910016,
+          "version" : "3.8.15.5-ultimate"
+        },
+        {
+          "date" : "2026-12-13T14:13:26Z",
+          "downloadURL" : "https:\/\/github.com\/123huaiyy\/LiveContainer-Ultimate\/releases\/download\/v3.8.15.4-ultimate\/LiveContainer-SideStore-3.8.15-Ultimate-ThemeMod.ipa",
+          "localizedDescription" : "- 内置 **StikDebug 升级至 3.3.0**（剥离 `KeepAliveWidget.appex` 保持零额外 App ID 消耗，新增 `sing-box` Scheme 与 21 种语言 408 条本地化补丁，复用三合一离线 DDI）。\n- **设置页新增「后台保活（防杀后台）」开关**：通过 `.mixWithOthers` 静音音频会话在后台持续保活，不打断其他应用播放，切出 App 或多任务时不易被系统挂起。\n- **LiveContainer、SideStore 与 StikDebug 统一支持 21 种界面语言**，并将 StikDebug 返回键统一为导航栏胶囊按钮。\n- **Ultimate-ThemeMod 模块全面升级至最新优化版**：\n  - 内置 [`LCAnimeTheme v1.4.3`](https:\/\/github.com\/123huaiyy\/LCAnimeTheme\/releases\/tag\/v1.4.3)：接入原版宿主长按能力（`Containers` 容器切换、打开数据文件夹、多任务\/运行切换、添加到主屏幕含保存图标与创建应用剪辑、跳转原生应用设置、带钥匙串清理的卸载），同时完整保留美化版全部快捷与自定义功能，并优化空闲巡检功耗。\n  - 内置 [`LCModHub v1.6.3`](https:\/\/github.com\/123huaiyy\/LCModHub\/releases\/tag\/v1.6.3)：消除弹窗关闭轮询与隐藏状态视图树遍历，进一步降低宿主前台功耗。",
+          "sha256" : "89ba9027a0d9e8a7734c385b6254cdae7a7c1384809397c9b381f36894a7aaba",
+          "size" : 84813244,
+          "version" : "3.8.15.4-ultimate"
+        },
+        {
+          "date" : "2026-12-12T01:59:00Z",
+          "downloadURL" : "https:\/\/github.com\/123huaiyy\/LiveContainer-Ultimate\/releases\/download\/v3.8.15.3-ultimate\/LiveContainer-SideStore-3.8.15-Ultimate-ThemeMod.ipa",
+          "localizedDescription" : "- StikDebug 改用与 SideStore 一致的导航栏按钮返回 LC。\n- LC、SideStore 和 StikDebug 支持 21 种界面语言，默认跟随系统，可在 LC 设置中手动切换。",
+          "sha256" : "f585c01c3c7935258a624278156e62b04b9fceb15b9b6d56b5b446677bebc173",
+          "size" : 84436319,
+          "version" : "3.8.15.3-ultimate"
+        },
+        {
+          "date" : "2026-12-10T08:38:11Z",
+          "downloadURL" : "https:\/\/github.com\/123huaiyy\/LiveContainer-Ultimate\/releases\/download\/v3.8.15.2-ultimate\/LiveContainer-SideStore-3.8.15-Ultimate-ThemeMod.ipa",
+          "localizedDescription" : "### 修复\n- 修复 SideStore 安装的外部应用无法调用内置 StikDebug 的问题：注册 `stikdebug` \/ `stikjit` URL Scheme，支持冷启动传参及区分宿主与独立版 StikDebug；顶栏 StikDebug 默认使用前台模式（长按可切多开窗口）。\n- 修复主题美化版在搜索状态下先收起输入法再关闭搜索时，顶部搜索\/标题区域与分类栏、应用列表布局重叠的问题。\n- 修复主题与悬浮模组后台常驻定时器、默认特效\/实时模糊导致的发热与掉电问题。\n- 修复内置 JIT 调试传输断线死循环、RunLoop 退出及包装 URL 解析问题。\n\n### 新增与调整\n- 内置 StikDebug 前台模式新增可拖动贴边悬浮按钮「返回 LC」，点一下即可直接切回 LiveContainer。\n- 内置模块更新至 `LCAnimeTheme v1.4.1` 与 `LCModHub v1.6.2`，默认采用低负载极简桌面网格布局与轻量半透明悬浮入口（特效可在主题设置中自行打开）。\n- 更新 `SHA256SUMS.txt` 与双版本构建校验（`Ultimate` 纯净三合一 + `Ultimate-ThemeMod` 美化模组三合一）。",
+          "sha256" : "889a0bf06bbdd0f4408458c2d2dd5b72c931cbdced3b653f8f1a46af13a7ea82",
+          "size" : 79910194,
+          "version" : "3.8.15.2-ultimate"
+        },
+        {
+          "date" : "2026-12-10T07:47:54Z",
+          "downloadURL" : "https:\/\/github.com\/123huaiyy\/LiveContainer-Ultimate\/releases\/download\/v3.8.15.1-ultimate\/LiveContainer-SideStore-3.8.15-Ultimate-ThemeMod.ipa",
+          "localizedDescription" : "### 修复\n- 修复 SideStore 安装的外部应用无法调用内置 StikDebug 的问题：注册 `stikdebug` \/ `stikjit` URL Scheme，支持冷启动传参及区分宿主与独立版 StikDebug；顶栏 StikDebug 默认使用前台模式（长按可切多开窗口）。\n- 修复主题美化版在搜索状态下先收起输入法再关闭搜索时，顶部搜索\/标题区域与分类栏、应用列表布局重叠的问题。\n- 修复主题与悬浮模组后台常驻定时器、默认特效\/实时模糊导致的发热与掉电问题。\n- 修复内置 JIT 调试传输断线死循环、RunLoop 退出及包装 URL 解析问题。\n\n### 新增与调整\n- 内置模块更新至 `LCAnimeTheme v1.4.1` 与 `LCModHub v1.6.2`，默认采用低负载极简桌面网格布局与轻量半透明悬浮入口（特效可在主题设置中自行打开）。\n- 更新 `SHA256SUMS.txt` 与双版本构建校验（`Ultimate` 纯净三合一 + `Ultimate-ThemeMod` 美化模组三合一）。",
+          "sha256" : "898d2a921aa41c4055ab04f9f3b28b31ee737dd52fdd19d153367b9658ce107f",
+          "size" : 79903596,
+          "version" : "3.8.15.1-ultimate"
+        },
+        {
+          "date" : "2026-12-06T17:26:08Z",
+          "downloadURL" : "https:\/\/github.com\/123huaiyy\/LiveContainer-Ultimate\/releases\/download\/v3.8.15-ultimate\/LiveContainer-SideStore-3.8.15-Ultimate-ThemeMod.ipa",
+          "localizedDescription" : "LiveContainer 3.8.15 Ultimate（纯净版 + 内置 LCAnimeTheme v1.3.9 & LCModHub v1.6.1 双版本）+ 简体中文补丁版 SideStore 0.7.0 (`6c257acf`) + 内置 StikDebug 3.2.2 \/ StikJIT 2.0.1 + 内置离线 DDI + 代理回环优先与一键覆写。\n\n### 本次 3.8.15 升级与修复亮点\n1. **同步升级上游 LiveContainer 3.8.15 (`5e25b29`)**：\n   - 切换苹果原生 `Security.framework` + `SwiftASN1` 签名器，彻底移除旧版 `ZSign.dylib` 与 `OpenSSL.xcframework`（包体精简近 2 MB，签名与证书校验更原生）；\n   - 内置 SideStore 底部信息栏新增显示当前设备型号；\n   - 手动导入证书时增加 Team ID 匹配校验。\n2. **同步升级内置 SideStore 至 `6c257acf`**：\n   - 合并上游 `iloader` 配对文件自动迁移与兼容性修复（#1799 \/ #1810）及 URL Scheme 下载 IPA 时的 Bundle ID 校验修复；\n   - 完整保留 `SideSign` 三项内存权限保留补丁、免费账号 Portal 两级回退、一键 `refreshall` 与原生 `ibtool` 编译简体中文汉化。\n3. **完整包含近期体验与 JIT 修复**：\n   - **未开 LocalDevVPN 底部液态玻璃 Tab 零卡顿**：拆分无网络探测的轻量接口，设置页 `NavigationLink` 全面懒加载，回环探测与配对状态完全后台异步化；\n   - **模拟器内检测不到内置 StikDebug \/ JIT 无法开启修复**：修复客体进程替换 `NSBundle.mainBundle` 后付费证书 \/ 自定义 Bundle ID 找不到 `LiveProcess.appex` 与离线 DDI 错位问题、修复 iOS 26\/27 新进程误注入 `hasTXM() == false`、补齐多任务转发宿主执行 \/ 旧版 `openURL:` \/ 宽泛协议参数 \/ 防重复 `vAttach` 保护，并扩展主流模拟器自动脚本匹配。\n\n### SHA-256 校验值\n```text\n176e792a41d349b16eb1a310a3cf789504f574545fb695afb8b6c99726a196a5  LiveContainer-SideStore-3.8.15-Ultimate.ipa\nc306a5093c61380a2e24165be4343ca56162ccffc949a564db76a5f58a6f7297  LiveContainer-SideStore-3.8.15-Ultimate-ThemeMod.ipa\n```",
+          "sha256" : "c306a5093c61380a2e24165be4343ca56162ccffc949a564db76a5f58a6f7297",
+          "size" : 79858732,
+          "version" : "3.8.15-ultimate"
+        },
+        {
+          "date" : "2026-12-06T16:29:19Z",
+          "downloadURL" : "https:\/\/github.com\/123huaiyy\/LiveContainer-Ultimate\/releases\/download\/v3.8.14-ultimate\/LiveContainer-SideStore-3.8.14-Ultimate-ThemeMod.ipa",
+          "localizedDescription" : "LiveContainer 3.8.14 Ultimate（纯净版 + 内置 LCAnimeTheme v1.3.9 & LCModHub v1.6.1 双版本）+ 简体中文补丁版 SideStore 0.7.0 + 内置 StikDebug 3.2.2 \/ StikJIT 2.0.1 + 内置离线 DDI + 代理回环优先与一键覆写。\n\n### 本次更新亮点（Commit 2157972）\n1. **修复未开 LocalDevVPN 时底部液态玻璃 Tab 严重卡顿**：\n   - 拆分无网络阻塞的 `inspectHostEntitlementsAndMemoryFast` 与独立回环探测接口；\n   - `LCSettingsView` 所有 `NavigationLink` 目标页改为懒加载，配对状态与诊断快照全面后台异步化，切 Tab 零主线程阻塞。\n2. **修复模拟器内检测不到内置 StikDebug \/ JIT 无法正常开启**：\n   - 修复客体模拟器替换 `NSBundle.mainBundle` 后找不到 `LiveProcess.appex`（尤其是付费开发者证书 \/ 自定义 Bundle ID 签名）及离线 DDI \/ 描述文件读取错位问题；\n   - 修复首次安装默认 JIT 引擎不一致导致跳过模拟器脚本自动匹配的问题；\n   - 修复新 `LiveProcess` 进程中未先探测 TXM 即向 `universal.js` \/ `legacy.js` 注入 `hasTXM() == false` 导致 iOS 26\/27 TXM 模拟器无法保持断点监听的问题；\n   - 补齐多任务模式（`LiveProcess` 转发至宿主 LiveContainer）、旧版 1 参数 `openURL:`、`enableJIT` \/ 裸 `stikdebug:\/\/` \/ `script=` 参数拦截、防重复 `vAttach` 冲突保护，以及未装外置 StikDebug 时的无缝内置兜底；\n   - 扩展模拟器名称与 Bundle ID 多级自动脚本匹配（MeloNX、DolphiniOS、Manic EMU、Folium、Cytrus、Azahar、Provenance、RetroArch、PPSSPP、Flycast、UTM、ARMSX2、Amethyst\/PojavLauncher 等）。\n\n### SHA-256 校验值\n```text\ne994da24ca25f583f41ebf3df502a7a834476b3d31880e40e714e8ebd36dcfd4  LiveContainer-SideStore-3.8.14-Ultimate.ipa\n98958e73ca6f1c7953d3f01ee172751554dbcebc78392d572dc79ff7e6d09ada  LiveContainer-SideStore-3.8.14-Ultimate-ThemeMod.ipa\n```",
+          "sha256" : "98958e73ca6f1c7953d3f01ee172751554dbcebc78392d572dc79ff7e6d09ada",
+          "size" : 81829905,
+          "version" : "3.8.14-ultimate"
+        }
+      ]
+    },
+    {
+      "appPermissions" : {
+        "entitlements" : [
+
+        ],
+        "privacy" : {
+
+        }
+      },
+      "bundleIdentifier" : "io.nekohasekai.swipt",
+      "category" : "utilities",
+      "developerName" : "nekohasekai",
+      "iconURL" : "https:\/\/raw.githubusercontent.com\/bebound\/AltGallery\/refs\/heads\/master\/apps\/Swipt\/icon.webp",
+      "localizedDescription" : "Swipt automates this iPhone or iPad with JavaScript swiplets. It bundles a TypeScript SDK built on CoreDevice and the accessibility services, plus an MCP-compatible API for driving and debugging swiplets from your computer.",
+      "name" : "Swipt",
+      "screenshots" : [
+        {
+          "imageURL" : "https:\/\/raw.githubusercontent.com\/bebound\/AltGallery\/refs\/heads\/master\/apps\/Swipt\/images\/swiplets.webp"
+        },
+        {
+          "imageURL" : "https:\/\/raw.githubusercontent.com\/bebound\/AltGallery\/refs\/heads\/master\/apps\/Swipt\/images\/developer.webp"
+        },
+        {
+          "imageURL" : "https:\/\/raw.githubusercontent.com\/bebound\/AltGallery\/refs\/heads\/master\/apps\/Swipt\/images\/pair.webp"
+        }
+      ],
+      "screenshotURLs" : [
+        "https:\/\/raw.githubusercontent.com\/bebound\/AltGallery\/refs\/heads\/master\/apps\/Swipt\/images\/swiplets.webp",
+        "https:\/\/raw.githubusercontent.com\/bebound\/AltGallery\/refs\/heads\/master\/apps\/Swipt\/images\/developer.webp",
+        "https:\/\/raw.githubusercontent.com\/bebound\/AltGallery\/refs\/heads\/master\/apps\/Swipt\/images\/pair.webp"
+      ],
+      "subtitle" : "The universal iOS automation platform",
+      "tintColor" : "#455A64",
+      "versions" : [
+        {
+          "date" : "2026-12-25T18:04:32Z",
+          "downloadURL" : "https:\/\/github.com\/swipt-automation\/swipt\/releases\/download\/nightly\/Swipt.ipa",
+          "localizedDescription" : "* Replace the power state API on iOS with a general IORegistry API with API level 9\n* Fix app icons being downloaded again by every incremental update\n* Fix inconsistent wording in the Simplified Chinese translation\n* Publish a TrollStore package and move the AltStore source to swipt-packages\n* Let swiplets choose which clipboard types to read on iOS\n* Fix system paste dialogs getting stuck when reading clipboard content synced from other devices\n* Reshape the clipboard API on iOS into pasteboard.text and pasteboard.items with API level 8\n* Support images, files and all other content types in the clipboard API on iOS\n* Fix formatted text and text synced from other devices missing from clipboard reads on iOS\n* Expose the power state and Markdown views to swiplets\n* Fix clipboard content synced from other devices being treated as concealed\n* Fix crashes when JavaScript garbage collection runs during image operations\n* Run builds manually to save macOS runner time\n* Fix builds not using the latest stable Xcode\n* Fix iOS and macOS builds canceled for lack of GitHub runners\n* Fix iOS builds depending on runners with Xcode 27 preinstalled\n* Fix nightly being published after canceled builds\n* Fix app names not following the device language on iOS\n* Remove the pairing code from in-app pairing and fix Settings merging Swipt with other paired hosts\n* Add pairing with iPhone and iPad over the local network to the CLI\n* Add direct lockdown connections using the LDProbe technique\n* Fix taps on elements that replaced the target on iOS\n* Fix stale screen geometry after rotation and folding on iOS\n* Fix notification and resource usage watches stopping after reconnection on iOS\n* Expose Darwin notifications to swiplets and support jailbroken iOS 16.4 in the builder\n* Fix missed taps on switches on jailbroken iOS\n* Retry accessibility reads while apps start on jailbroken iOS\n* Fix stale foreground app tracking after process termination on iOS\n* Recover Bonjour advertising on iOS and macOS after registration failures\n* Fix element coordinates of apps placed in compatibility mode on iOS\n* Pre-authorize notifications on jailbroken iOS\n* Fix background assertion crash on iOS\n* Update README and deb metadata for jailbroken iOS\n* Refactor jailbroken iOS backend\n* Support jailbroken iOS down to 16.4\n* Add jailbroken iOS backend and deb packaging\n* Fix Bonjour advertisement disconnects\n* Fix tapping table cells on iOS\n* Fix iOS build tags in computer package\n* Fix dynamic imports in Swiplet extension bundles\n* Fix CLI startup without Node.js and package resolution\n* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dynamically link iOS and Android dependencies and download APKs incrementally\n* Wait for npm package availability before publishing CLI\n* Fix mDNS discovery, driver lifecycle and CLI command handling\n* Split Swiplet builder into @swipt\/builder\n* Fix CI runner assignment, caching and build parallelism\n* Rewrite the CLI in Go\n* Move Android core client and HTTP requests to libSwipt\n* Fix Android core disconnects in the background\n* Support multi-condition availability, version ranges and jailbreak requirements\n* Fix missing and inaccurate translations\n* Fix connecting to iOS 17.0 to 17.3 devices from a computer\n* Support iOS 17.0 to 17.3\n* Download only changed files of the IPA when sideloading\n* Lower the minimum iOS version to 17 in the README\n* Update the developer disk image with the personalized variant\n* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS JIT debugserver session\n* Add iOS JIT support to device, gRPC, JS API, and CLI\n* Discover wireless Android devices over mDNS\n* Fix secrets context in release_android job condition\n* Add Android release build and CI workflow\n* Support Android in sideload, setup, and dev commands\n* Add Android app and build tooling\n* Add Android core, device layer, graphics backend, and local app RPCs\n* Support multi-platform swiplet builds and availability checks in CLI\n* Split automation runtime and host by target OS with API level 4\n* Unify internal\/graphics with event-driven Darwin cancellation\n* Extract api.Publish and api.Device\n* Extract tailscale.Controller and rename login Wait to Complete\n* Extract internal\/fault, internal\/screen, and internal\/selector\n* Avoid redundant SpringBoard reads when dismissing setup alerts\n* Fix sideload setup stalling on permission alerts and reopening Settings\n* Discover vphone virtual machines without Launchpad\n* Request unicast mDNS responses in the CLI\n* Replace polling loops with event-driven notifications\n* Fix sideload setup opening Settings after the Always location alert\n* Stream discovered devices into the CLI device picker\n* Request Always location access for the background service\n* Fix pairing, language updates and container SQLite in the driver\n* Fix cellular data being detected on Wi-Fi\n* Fix wrong and unsourced claims in comments\n* Fix the inner display of iPhone Duo being ignored\n* Translate the CLI with i18next\n* Enable strict type checking for the CLI and the dev tools\n* Add contexts to the CLI translations\n* Rework the swipt-driver interface and add API tokens to swipt driver\n* Fix the driver build tool ignoring unpack options for ZIP archives\n* Replace the hand-written ZIP code of the CLI with fflate\n* Simplify screen streaming and recording\n* Share one atomic file write\n* Fix mDNS browsing and name conflict handling\n* Simplify the JavaScriptCore adapter\n* Add swipt driver to serve a device from the computer\n* Build the Linux and Windows driver with the WebKit of a Bun release\n* Port the driver and the CLI to Linux and Windows\n* Follow Apple's terms and style guides in the CLI translations\n* Improve automatic unlocking\n* Remove unsourced and misattributed claims from comments\n* Require iOS 26 for the accessibility API\n* Fix network lockdown connections closing without a heartbeat\n* Extend Swiplet icon colors\n* Add the chart and data grid components\n* Remove the guards against bad values from Swiplets\n* Add stream actions and the process API\n* Fix lifecycle and concurrency bugs\n* Simplify loopback VPN setup\n* Fix cancellation and validation bugs\n* Follow the Apple Style Guide in the CLI strings\n* Allow sideload install to downgrade Swipt\n* Fix fetch crashing in Swiplet interfaces\n* Clean up legacy designs\n* Pause services and the API while the device is unavailable\n* Replace the background audio with the developer service\n* Fix slow detection of unsupported networks\n* Resolve DNS with the system configuration on iOS\n* Detect the foreground app right after connecting\n* Connect touch input before the first tap\n* Send input without checking the lock state\n* Split the CLI commands into one file each\n* Fix the detection of the foreground app\n* Download swiplet updates on demand and show progress\n* Number enumerations with iota\n* Skip unchanged builds in dev install\n* Reformat code\n* Fix the position of the repository loading indicator\n* Fix choosing VPN addresses that do not loop back\n* Generate the CLI's Protobuf code as TypeScript\n* Move the CLI to TypeScript\n* Generate Protobuf code with buf\n* Version releases automatically and publish packages on release\n* Use the stable official swiplets feed in stable builds\n* Replace outdated Developer Disk Images\n* Fix tunnel uploads stalling on large TLS records\n* Fix loopback setup not advancing after the tunnel is found\n* Merge the release workflow into the build workflow\n* Fix publishing when the new draft is not listed yet\n* Reject outdated swiplets\n* Add available() and minimum iOS versions for swiplets\n* Support iOS 17.4\n* Fix calls hanging when their results can't be converted\n* Fix accessibility snapshots failing on infinite frames\n* Refactor the screen API\n* Cancel Vision requests when the call is aborted\n* Accept only file handles as files\n* Track the foreground app without accessibility and close idle accessibility connections\n* Fix setup failing to open Swipt\n* Fix slow device list\n* Fix screen-viewing notification dismissal\n* Add CONTRIBUTING.md\n* Fix leaked accessibility connections\n* Check the API level against the last stable release\n* Improve accessibility reads and taps\n* Add HTTP APIs\n* Restore missing localizations\n* Detect loopback VPNs with IPv6 addresses\n* Add swiplet API levels and an updates sheet\n* Add Tailscale support\n* Improve Cloudflare tunnel setup\n* Preserve error causes\n* Show that cellular data is unsupported in setup\n* Recover automation from dropped device connections\n* Update outdated Developer Disk Images\n* Add basic vphone support\n* Separate the app intents API and match the system dialogs\n* Move graphics to Objective-C in cgo\n* Fix setup failing while Swipt relaunches\n* Share the install flow between sideload and dev\n* Fix missing Developer Disk Image in IPA\n* Share the bundle identifier between sideload and dev builds\n* Preserve the swiplet order in swiplets.json\n* Add sideload setup command\n* Persist the simulated location\n* Add the official swiplet repository\n* Move preferredLocalizations to @swipt\/api\/localization\n* Remove the expo-localization shim from extensions\n* Add place search to swiplets\n* Add expo-maps to swiplets\n* Fix database change events firing before commit\n* Close the screen feed sooner when idle\n* Fix the swiplet runtime without the dev menu\n* Fix element taps and their timeline events\n* Fix updating Swipt on a locked device\n* Print API URLs after sideloading\n* Cache sideload downloads\n* Re-provision when the signing certificate is revoked\n* Add skills update workflow\n* Build only what changed\n* Localize the CLI\n* Add CLI translations\n* Move documentation to swipt.io\n* Fix sideload masking device errors\n* Clean up documentation content\n* Imprve the pairing guide\n* Fix pairing expiring in the background\n* Fix swipt-server published to GitHub releases\n* Localize the documentation\n* Add initial documentation\n* Add documentation site\n* Open Settings when the developer is not trusted\n* Reuse the ExpoModulesJSI build in the app\n* Improve CI caching and reliability\n* Only list sideloaded devices for update and uninstall\n* Add sideload command\n* Add app icon\n* Update DeveloperDiskImage\n* Add CLI REPL server\n* Format with bun fmt\n* Move simple development commands back to the Makefile\n* Add golangci-lint and fix lint issues\n* Fix the Swipt package versions in new projects\n* Fix the missing installed build check\n* Fix the REPL output format\n* Fix expo-sqlite missing APIs\n* Fix per-iteration let bindings in Swiplet interfaces\n* Fix bad values from Swiplets crashing Swipt\n* Build ExpoModulesCore from source\n* Give Swiplet interfaces the web APIs of extensions\n* Isolate Swiplet interfaces from each other\n* Support import in the REPL\n* Fix crypto.subtle missing algorithms\n* Fix TextDecoder missing legacy encodings\n* Load parts of the runtime on demand\n* Fix web APIs that didn't follow their standards\n* Remove the network APIs\n* Remove expo-file-system\n* Give each Swiplet and the REPL a cache directory\n* Fix native bindings leaking to Swiplets\n* Reduce the memory used by ASCII scripts\n* Choose the install device by name or UDID\n* Rework networking for Swiplets\n* Update frontend dependencies\n* Add SQLite support for Swiplets\n* Fix the CI build\n* Build and install the app with one command\n* Organize the CLI by what each command operates on\n* Make the SDK usable without helper scripts\n* Refactor onboarding UI\n* Add swiplet info, reordering and database tables\n* Hold taps for a millisecond and drop the hold option and the rest after drags\n* Add accessibility.tap, which taps an element once a tap would reach it\n* Retry a launch when the previous process is still exiting\n* Reopen the swiplet behind an error notification and give interfaces reportError\n* Localize the App Shortcuts phrases with strings files\n* Skip screen probes while the region keeps changing and trace recording.find\n* Recognize text at the density its minimum height needs\n* Fix touch moves dropped by the device\n* Share one downscaled frame between screen comparisons\n* Keep the input connection when unlocking an unlocked device\n* Keep the screen geometry while its orientation holds\n* Tell the foreground app from the device's process states\n* Trace screen matching, input and the screen feed\n* Give the REPL a data directory\n* Find matches in screen recordings\n* Localize the app and swiplets\n* Add screen.find\n* Align recording frames with the event clock\n* Recognize text in the device languages by default\n* Use the Remote Desktop mode for the screen feed\n* Cache the lock state for input\n* Replace accessibility locators with find and element actions\n* Add README\n* Report swiplet interface errors and logs\n* Fix the swiplet archive layout\n* Use a standard alert to confirm swiplet deletion\n* Support worklets in swiplet interfaces\n* Rebuild the runtime bundle when shared sources change\n* Apply Metro transforms in swiplet builds\n* Improve CI caching\n* Show swiplet interfaces full screen and snapshot the front app by default\n* Fix the publish check ignoring the CLI\n* Refactor the CLI\n* Import swiplets only as .swiplet files and simplify the swiplet list\n* Merge the Go CLI into the npm CLI\n* Describe sources in package.json\n* Publish packages only when they change\n* Localize repository names\n* Align repository rows with the add row\n* Fix URL fields\n* Add repository icons\n* Put Add Repository first\n* Copy the license when publishing\n* List swiplets relative to the source by default\n* Add swiplet repositories\n* Fix nightly package publishing\n* Add .swiplet files and the npm API packages\n* Restructure swiplet SDK and add shared file system API\n* Fix loopback VPN prompt\n* Move protobuf to internal\/proto\n* Add swiplet\n* Separate local and Cloudflare MCP servers\n* Fix setText not registering as an edit in text views\n* Add Cloudflare tunnel for MCP server\n* Replace slog with sing logger\n* Fix workflow file list paths\n* Move workflow editor bar to keyboard accessory\n* Advertise MCP server via Bonjour and show local host name\n* Move automatic unlock to its own page and apply changes live\n* Simplify server start and stop with MCP\n* Init commit",
+          "minOSVersion" : "16.4",
+          "size" : 71176231,
+          "version" : "0.1.0"
         }
       ]
     },
@@ -708,11 +861,11 @@
   ],
   "description" : "由 Alxa 生成发布：把收录仓库的 GitHub Release 应用整理成 AltStore \/ SideStore 订阅源。",
   "featuredApps" : [
+    "local.123huaiyy\/livecontainer-ultimate",
     "local.huami1314\/facet",
+    "local.vincentgan260\/glassforslabs",
     "local.kolbicz\/wqfiles",
-    "local.iluxb\/alxa",
-    "local.kianuni\/erosion-cn",
-    "local.yangjiiii\/blobswap"
+    "io.nekohasekai.swipt"
   ],
   "headerURL" : "https:\/\/raw.githubusercontent.com\/iLuxb\/Alxa\/main\/source-header.png",
   "iconURL" : "https:\/\/raw.githubusercontent.com\/iLuxb\/Alxa\/main\/client\/ios\/AltBridge\/Assets.xcassets\/AppIcon.appiconset\/icon-light.png",
