@@ -268,6 +268,38 @@
       "tintColor" : "1F6FEB",
       "versions" : [
         {
+          "date" : "2026-12-31T08:22:32Z",
+          "downloadURL" : "https:\/\/github.com\/huami1314\/Facet\/releases\/download\/v0.4.12\/Facet_0.4.12.ipa",
+          "localizedDescription" : "Supports iOS\/iPadOS 27.0–27.2.1.\n\n### Fixed\n\n- Fixed the time colon overlapping the digits next to it with some fonts.\n- Fixed letters, digits, punctuation and Japanese kana sitting slightly off to one side after applying a font.\n- Fixed character size and line spacing adjustments having no effect on English, digits and Japanese.\n\n### Added\n\n- Added a Chinese punctuation spacing adjustment.\n\n---\n\n支持 iOS\/iPadOS 27.0–27.2.1。\n\n### 修复\n\n- 修复部分字体的时间冒号与旁边数字重叠的问题。\n- 修复应用字体后英文、数字、标点和日文假名左右位置略有偏移的问题。\n- 修复字面大小和行距调整对英文、数字和日文不生效的问题。\n\n### 新增\n\n- 新增中文标点间距调整。",
+          "sha256" : "01daf3bec071e8684c18cc034660e96981f3e47d2a205b8522a9e3040d96c39a",
+          "size" : 4251661,
+          "version" : "0.4.12"
+        },
+        {
+          "date" : "2026-12-31T03:08:20Z",
+          "downloadURL" : "https:\/\/github.com\/huami1314\/Facet\/releases\/download\/v0.4.9\/Facet_0.4.9.ipa",
+          "localizedDescription" : "Supports iOS\/iPadOS 27.0–27.2.1.\n\n### Fixed\n\n- Fixed some characters overlapping after applying a font.\n- Fixed some characters showing up as boxes after applying a font.\n\n---\n\n### 修复\n\n- 修复应用字体后部分字符重叠的问题。\n- 修复应用字体后部分字符显示为方框的问题。",
+          "sha256" : "21efd5f5faff677c9e3d1ba31b1dda2123b5348b7e2d891ce482cde9b1b77dcd",
+          "size" : 4244297,
+          "version" : "0.4.9"
+        },
+        {
+          "date" : "2026-12-30T20:09:16Z",
+          "downloadURL" : "https:\/\/github.com\/huami1314\/Facet\/releases\/download\/v0.4.8\/Facet_0.4.8.ipa",
+          "localizedDescription" : "Supports iOS\/iPadOS 27.0–27.2.1.\n\n### Fixed\n\n- Fixed some symbols showing up blank after applying a font.\n\n---\n\n### 修复\n\n- 修复应用字体后部分符号显示为空白的问题。",
+          "sha256" : "d0df8574ae4ee58021deac3a59711650643b8d69751ec3938ce023f595cc9ae6",
+          "size" : 4244344,
+          "version" : "0.4.8"
+        },
+        {
+          "date" : "2026-12-30T15:48:10Z",
+          "downloadURL" : "https:\/\/github.com\/huami1314\/Facet\/releases\/download\/v0.4.6\/Facet_0.4.6.ipa",
+          "localizedDescription" : "Supports iOS\/iPadOS 27.0–27.2.1.\n\nThis update brings full, professional font editing and selection: import one font and have Facet apply it across English, Chinese, Japanese and Korean automatically, plus battery-number font support and Lock Screen clock improvements.\n\n### Added\n\n- System font, one tap: import a single font and apply it everywhere it has glyphs for — English, Chinese, Japanese, Korean, the Lock Screen clock and the battery numbers — in one go. Characters the font doesn't include keep the current system font.\n- System font: Japanese, Korean and Battery \/ Status Bar are now targets, and the right font is chosen automatically per language. You can still pick one target to replace just that file.\n- Built-in font editor: adjust character size (how large the glyphs are within their spacing) and line spacing for the font you apply.\n- Home Screen: set app icon size and adjust horizontal and vertical spacing, with values that don't fit limited automatically.\n- Home Screen: option to remove the Dock background.\n- Home Screen & Dock changes are remembered and re-applied automatically after the Home Screen refreshes or the device restarts.\n\n### Changed\n\n- Reorganized the Home Screen & Dock page: each tweak is a single switch with its settings shown inline.\n- Facet keeps working when you switch to another app and come back, instead of starting over.\n- Completed the English localization.\n\n### Fixed\n\n- Fixed Home Screen icons bunching up, overlapping or misaligning after changing the number of columns or rows.\n- Fixed changing the Dock column count disturbing the Home Screen icon layout.\n- Fixed Chinese full-width punctuation leaving an extra empty space after applying a font.\n- Fixed symbols the font actually contains (math signs, enclosed numbers, misc marks, Greek, …) showing blank after applying a Chinese\/Korean font — the replacement now carries the font's full coverage.\n- Fixed brackets\/parentheses overlapping into the next character.\n- Lock Screen clock font: fixed digits built from shared shapes rendering wrong, and kept tall digits within the clock's height.",
+          "sha256" : "bb1f15d12b57d6da326847e17ba10e2d650beeaa438c3cdafaa648110d327afe",
+          "size" : 4238354,
+          "version" : "0.4.6"
+        },
+        {
           "date" : "2026-12-29T18:09:42Z",
           "downloadURL" : "https:\/\/github.com\/huami1314\/Facet\/releases\/download\/v0.4.5\/Facet_0.4.5.ipa",
           "localizedDescription" : "English | [简体中文](https:\/\/github.com\/huami1314\/Facet\/blob\/v0.4.5\/CHANGELOG_ZH-CN.md)\n\nSupports iOS\/iPadOS 27.0–27.2.1.\n\n### Added\n\n- Lock Screen clock font: import any font to restyle the Lock Screen clock digits, with adjustable size and spacing and a live preview.",
@@ -314,38 +346,6 @@
           "sha256" : "66be9f6089d81142a23d8bd0b673756c37028f5e33d74e498b1f937f1589aa99",
           "size" : 3953348,
           "version" : "0.4.0"
-        },
-        {
-          "date" : "2026-12-20T17:15:54Z",
-          "downloadURL" : "https:\/\/github.com\/huami1314\/Facet\/releases\/download\/v0.2.6\/Facet_0.2.6.ipa",
-          "localizedDescription" : "English | [简体中文](https:\/\/github.com\/huami1314\/Facet\/blob\/main\/CHANGELOG_ZH-CN.md)\n\n### Switch Operation & Verification Guide (PDF)\n\n- **English**: [`Facet_Switches_Verification_Guide_EN.pdf`](https:\/\/github.com\/huami1314\/Facet\/releases\/download\/v0.2.6\/Facet_Switches_Verification_Guide_EN.pdf)\n- **简体中文**: [`Facet_Switches_Verification_Guide_ZH.pdf`](https:\/\/github.com\/huami1314\/Facet\/releases\/download\/v0.2.6\/Facet_Switches_Verification_Guide_ZH.pdf)\n\n### Added\n\n- **AirDrop Permanent “Everyone” Mode** (Tools → AirDrop): removes the 10-minute automatic revert back to “Contacts Only” across all regions (including Mainland China models). Applies immediately without rebooting or respringing, with optional direct “Everyone” switch and one-tap restore.\n- **Apple Watch Cross-Version Pairing** (Tools → Watch Pairing): unlocks `NanoRegistry` compatibility bounds and retired chip-ID restrictions so lower-iOS iPhones can pair newer watchOS watches without updating iOS, and newer iOS can pair older Apple Watch models (existing paired Watch data is preserved).\n- **Liquid Glass Customization** (Tools → Liquid Glass): live preview card; applies on Refresh SpringBoard:\n  - **Hide iOS 27 black drop shadows under clear Liquid Glass**: removes the dark shadows beneath transparent Liquid Glass controls and bars for a cleaner appearance (verify with Home Screen icons set to **Clear** mode).\n  - **Per-surface rim highlight removal**: strip bright specular borders independently on the Dock, folders, widgets, or across all surfaces while keeping glass refraction.\n  - **Surface & app controls**: revert Dock to classic blur, enable flat Home Screen icons, enable Liquid Glass on older-SDK native UIKit\/SwiftUI apps, override developer `Info.plist` Liquid Glass opt-outs, and adjust highlight\/border opacity.\n- **CarPlay Wallpaper Replacement** (Tools → CarPlay Wallpaper): preview Dark and Light CarPlay wallpapers, replace single or batch slots at native dimensions with automatic backups and restore; reconnect CarPlay to apply.\n- **New System Tweaks** (apply on Refresh SpringBoard): **numeric Wi-Fi \/ signal RSSI (`dBm`) in status bar**, **single-tap status bar to open Control Center** (tap left time or right signal\/battery area outside the Dynamic Island pill), **suppress “No SIM Card Installed” alerts**, **allow window resizing for all apps**, skip unlock icon fly-in animation, disable App Switcher snapshots, disable wallpaper parallax, allow notification banners during screen sharing, haptic tap on Raise to Wake, and show internal diagnostic widgets.\n- **Lock Screen Passcode Theme** (#23): import `.passthm` or ZIP archives containing `0–9` key artwork, preview all ten keys, apply at native dimensions with verified backups, save themes locally, and restore original artwork.\n- **Wallet Card Face gallery, text overlay, bulk apply & skin packs** (#41): 50+ built-in card designs across 8 categories, custom text overlay in the crop sheet, bulk apply across all Wallet cards, and `.json` skin pack import\/export.\n- **Batch PNG icon import, Status Bar SIM badges & presets, Settings transfer & AI Organizer options** (#5, #30, #76, #82): batch-import `bundleID.png` icon folders, customize or hide primary\/secondary SIM badge labels (#68), named status bar presets, full settings\/presets JSON export & import, advanced AI Home Organizer API parameters, and backup card artwork thumbnails & full-size preview.\n\n### Improved & Fixed\n\n- **System file write safety hardening**: added strict per-key `SystemStatus.framework` subclass validation and live `STStatusBarData` unarchive verification before writing `StatusBarOverrides.archive`, removed premature file truncation, and added byte-for-byte readback verification with automatic rollback.\n- **Refined per-module activation & `cfprefsd` cache synchronization**: flushes `cfprefsd` before and after preference file writes so Refresh SpringBoard immediately loads updated `.GlobalPreferences` \/ domain keys without reverting them, posts Darwin reload notifications (AirDrop applies immediately, Camera and Safari apply on app relaunch), and shows a floating Apply bar whenever changes are pending.\n- **Fixed iOS 17 \/ 18 `NSFileProviderErrorDomain -1005` on Library grants** (#66, #69, #81).\n- **Fixed custom icons opening `facet.local` in browsers \/ in-app browsers** (#64, #70, #78).\n- **Fixed iOS 16 Wallet photo picker crop sheet (#73), AI Home Organizer folder app retention, and Backups tab reload loop (#50, #72)**, and updated compatibility docs to iOS 27.3 (#55, #59).",
-          "sha256" : "fb7641b3f4991f6e57b71028038d2dbed7369de3f883cabe1bdca7362c3e0978",
-          "size" : 2621336,
-          "version" : "0.2.6"
-        },
-        {
-          "date" : "2026-12-16T08:44:08Z",
-          "downloadURL" : "https:\/\/github.com\/huami1314\/Facet\/releases\/download\/v0.2.5\/Facet_0.2.5.ipa",
-          "localizedDescription" : "English | [简体中文](https:\/\/github.com\/huami1314\/Facet\/blob\/v0.2.5\/CHANGELOG_ZH-CN.md)\n\n### Improved\n\n- **Auto-activate Sandbox Token**: Opening **About → Sandbox Token (blobswap)** now automatically activates and refreshes the transferable sandbox-extension token in the background once per session (without overwriting your clipboard or showing a popup), so you don't need to tap Activate every time you revisit the page.",
-          "sha256" : "c16697ec012288ae296ffea6f661157a5c0ff274eb9c72f4e66cd51a9eea7b6f",
-          "size" : 1621341,
-          "version" : "0.2.5"
-        },
-        {
-          "date" : "2026-12-16T08:26:25Z",
-          "downloadURL" : "https:\/\/github.com\/huami1314\/Facet\/releases\/download\/v0.2.4\/Facet_0.2.4.ipa",
-          "localizedDescription" : "English | [简体中文](https:\/\/github.com\/huami1314\/Facet\/blob\/v0.2.4\/CHANGELOG_ZH-CN.md)\n\n### Added\n\n- **Built-in Activation Helper (Generate & Copy Sandbox Token)**: Facet can now grant and issue transferable read-write sandbox-extension tokens (`Containers\/Data\/Application`, `Media`, `Library`) directly from **About → Sandbox Token (blobswap)** and copy them to the clipboard, so other Bundle IDs (another Facet build or other hotd0g tools) can paste and run without an explicit App ID match.\n\n### Improved\n\n- Clearer XPC \/ Bundle ID mismatch error message guiding users to match the Bundle ID to the signing certificate's App ID or sign via SideStore \/ AltStore \/ LiveContainer \/ a wildcard certificate.\n- Fixed `isUnsandboxed` detection so importing a `\/private\/var\/mobile\/Media` sandbox token can no longer falsely classify a sandboxed build as TrollStore unsandboxed.",
-          "sha256" : "f6abc9b64a8e41369ed8594cc058d26c6ade65da47f6d14949c0b856e48dd16f",
-          "size" : 1620319,
-          "version" : "0.2.4"
-        },
-        {
-          "date" : "2026-12-14T12:46:40Z",
-          "downloadURL" : "https:\/\/github.com\/huami1314\/Facet\/releases\/download\/v0.2.3\/Facet_0.2.3.ipa",
-          "localizedDescription" : "English | [简体中文](https:\/\/github.com\/huami1314\/Facet\/blob\/v0.2.3\/CHANGELOG_ZH-CN.md)\n\n### Added\n\n- **iPhone Duo & iPad adaptive display support**: supports full-screen resizing on unfolded inner displays and all orientations without triggering the unadapted compatibility prompt.\n- **Expanded Camera switches** (automatically filtered by device model and iOS version):\n  - Always-on top indicators: live physical lens aperture, manual focus position, and Dual Capture front PIP indicator.\n  - Practical switches: single shot on self-timer (disables 10-photo burst), preserve all Camera settings, night starburst mitigation, C2PA provenance capture, orientation guide overlay, mute video recording audio, and alternate Camera UI layout.\n  - Advanced overrides: Personal Photographer mode (iOS 27+), plus Smart Framing, Cinematic audio mixing, TrueVideo, and Ultra Wide\/Telephoto Night mode on older models.\n- **Four new System Tweaks groups** (all with in-place backups and one-tap restore):\n  - **Display**: high refresh rate and Variable Refresh Rate (VRR) on external USB-C displays.\n  - **Safari**: unlimited tabs (removes the 500-tab limit) and built-in automatic dark mode for web pages (iOS 27+).\n  - **Clipboard**: disable Universal Clipboard while keeping Handoff, announce all silent background pastes, and play a sound on paste.\n  - **Accessibility**: hide the Back Tap confirmation banner, enhanced percussion\/vocals in Music Haptics, and AssistiveTouch bubble mode.\n\n### Fixed\n\n- Fixed Call Tones silencing failing on iOS 27 devices where `StopDisclosure.caf` is absent or replaced by a directory.\n- Fixed preference backup permission errors when saving System Tweaks or Camera switches on some systems.\n- Fixed \"Dual front & rear video\" resetting after a force restart.",
-          "sha256" : "95b297463ec022dcf064fcc37fe1a230ffc49f8d82deb02b492b0bfd9aa6cebe",
-          "size" : 1597951,
-          "version" : "0.2.3"
         }
       ]
     },
@@ -531,6 +531,38 @@
       "tintColor" : "1F6FEB",
       "versions" : [
         {
+          "date" : "2027-01-01T10:50:31Z",
+          "downloadURL" : "https:\/\/github.com\/123huaiyy\/LiveContainer-Ultimate\/releases\/download\/v3.8.19.1-ultimate\/LiveContainer-SideStore-3.8.19-Ultimate-ThemeMod.ipa",
+          "localizedDescription" : "- 升级到 LiveContainer 3.8.19，恢复官方横排列表，可按名称、安装时间或最近启动排序。美化版在设置中选择「列表」使用官方横排，切回「网格」恢复主题主页。\n- 修复旧版自定义排序在拖动后可能被覆盖的问题，保留 Tweaks 和 Add-ons 独立加载、多任务横屏及悬浮切换。\n- 内置 StikDebug 升级至 3.4.0，更新离线 DDI。重新进入 SideStore 时尝试恢复缺失的远程配对协议设置。\n- 增加账号保护，已有登录数据时停用一键配置，登录失败时避免主动退出已有账号。\n\n**登录提醒**  本版未合并 PR #35，未确认解决 SideStore 新登录报错 -20970。已登录用户请勿退出账号。登录和续签尚未经过真机验证。",
+          "sha256" : "0f5fb68b7cb12dfbf34aa451c89aa8865be24db2e67959b33c5ef2179f8b483e",
+          "size" : 89757009,
+          "version" : "3.8.19.1-ultimate"
+        },
+        {
+          "date" : "2026-12-31T05:20:51Z",
+          "downloadURL" : "https:\/\/github.com\/123huaiyy\/LiveContainer-Ultimate\/releases\/download\/v3.8.18.7-ultimate\/LiveContainer-SideStore-3.8.18-Ultimate-ThemeMod.ipa",
+          "localizedDescription" : "- 美化版修复自定义壁纸在冷启动和刷新时闪回主题背景的问题。刷新时复用已加载的画面，首次加载时以纯色过渡。\r\n- 多任务虚拟窗口支持跟随前台应用的横屏请求。播放器没有请求旋转时，可以点窗口标题选择「横屏全屏播放」或「返回竖屏」。\r\n- 美化版新增「悬浮球多任务切换」。开启后从应用列表重新启动支持的应用，切换时会优先返回原有窗口。系统仍可能暂停或回收后台任务。\r\n- 新增「隐藏侧栏和窗口栏」。从屏幕左边缘向内滑动可唤回，点折叠按钮再次隐藏。\r\n- 新开关都在「设置 → 多任务」，默认关闭。保留 3.8.18.6 的美化版启动修复。",
+          "sha256" : "393f2044f1b69c13601ff0aa60e1a20c454f4af4f5a122a82f9d4a4f7d078cf3",
+          "size" : 89986028,
+          "version" : "3.8.18.7-ultimate"
+        },
+        {
+          "date" : "2026-12-30T06:36:51Z",
+          "downloadURL" : "https:\/\/github.com\/123huaiyy\/LiveContainer-Ultimate\/releases\/download\/v3.8.18.6-ultimate\/LiveContainer-SideStore-3.8.18-Ultimate-ThemeMod.ipa",
+          "localizedDescription" : "- 修复美化版开启「跟随系统外观」后，部分设备再次启动时黑屏约 5 秒并闪退的问题。\n- 启动时先沿用上次的主题，窗口进入前台后再读取系统外观。已保存的浅色、深色主题选择会保留。\n- 普通版同步更新版本号。两版均保留 iPhone Duo 适配、模块加载、登录和免回环逻辑。",
+          "sha256" : "00a6e7eabb2ae4ec10cd8b3432ec638219c1ef97faa097ccf38793d348876216",
+          "size" : 89970604,
+          "version" : "3.8.18.6-ultimate"
+        },
+        {
+          "date" : "2026-12-30T03:34:02Z",
+          "downloadURL" : "https:\/\/github.com\/123huaiyy\/LiveContainer-Ultimate\/releases\/download\/v3.8.18.5-ultimate\/LiveContainer-SideStore-3.8.18-Ultimate-ThemeMod.ipa",
+          "localizedDescription" : "- 使用 Xcode 27.2 \/ iPhoneOS 27.2 SDK 构建，补齐 iPhone Duo 的宿主布局能力。\r\n- 保留现有模块加载、美化版、登录和免回环实现。\r\n- 修复「向 LC 注入模块」与 Add-ons 冲突导致部分模块失效、LCModHub 悬浮球不显示的问题，兼容原来的模块目录。\r\n- 改进 dylib 和 framework 导入及签名，安装失败时显示具体原因。\r\n- 美化版新增「跟随系统外观」，可分别选择浅色和深色主题。\r\n- 原版应用页可在「设置 → 界面」开启经典横排，默认保留网格。",
+          "sha256" : "48154d29c2a09b8ffadffffaa9d50ad19f17830ed87703a446fb52504e8fbd44",
+          "size" : 89970464,
+          "version" : "3.8.18.5-ultimate"
+        },
+        {
           "date" : "2026-12-29T18:54:56Z",
           "downloadURL" : "https:\/\/github.com\/123huaiyy\/LiveContainer-Ultimate\/releases\/download\/v3.8.18.4-ultimate\/LiveContainer-SideStore-3.8.18-Ultimate-ThemeMod.ipa",
           "localizedDescription" : "- 修复「向 LC 注入模块」与 Add-ons 冲突导致部分模块失效、LCModHub 悬浮球不显示的问题，兼容原来的模块目录。\n- 改进 dylib 和 framework 导入及签名，安装失败时显示具体原因。\n- 美化版新增「跟随系统外观」，可分别选择浅色和深色主题。\n- 原版应用页可在「设置 → 界面」开启经典横排，默认保留网格。",
@@ -577,38 +609,6 @@
           "sha256" : "f585c01c3c7935258a624278156e62b04b9fceb15b9b6d56b5b446677bebc173",
           "size" : 84436319,
           "version" : "3.8.15.3-ultimate"
-        },
-        {
-          "date" : "2026-12-10T08:38:11Z",
-          "downloadURL" : "https:\/\/github.com\/123huaiyy\/LiveContainer-Ultimate\/releases\/download\/v3.8.15.2-ultimate\/LiveContainer-SideStore-3.8.15-Ultimate-ThemeMod.ipa",
-          "localizedDescription" : "### 修复\n- 修复 SideStore 安装的外部应用无法调用内置 StikDebug 的问题：注册 `stikdebug` \/ `stikjit` URL Scheme，支持冷启动传参及区分宿主与独立版 StikDebug；顶栏 StikDebug 默认使用前台模式（长按可切多开窗口）。\n- 修复主题美化版在搜索状态下先收起输入法再关闭搜索时，顶部搜索\/标题区域与分类栏、应用列表布局重叠的问题。\n- 修复主题与悬浮模组后台常驻定时器、默认特效\/实时模糊导致的发热与掉电问题。\n- 修复内置 JIT 调试传输断线死循环、RunLoop 退出及包装 URL 解析问题。\n\n### 新增与调整\n- 内置 StikDebug 前台模式新增可拖动贴边悬浮按钮「返回 LC」，点一下即可直接切回 LiveContainer。\n- 内置模块更新至 `LCAnimeTheme v1.4.1` 与 `LCModHub v1.6.2`，默认采用低负载极简桌面网格布局与轻量半透明悬浮入口（特效可在主题设置中自行打开）。\n- 更新 `SHA256SUMS.txt` 与双版本构建校验（`Ultimate` 纯净三合一 + `Ultimate-ThemeMod` 美化模组三合一）。",
-          "sha256" : "889a0bf06bbdd0f4408458c2d2dd5b72c931cbdced3b653f8f1a46af13a7ea82",
-          "size" : 79910194,
-          "version" : "3.8.15.2-ultimate"
-        },
-        {
-          "date" : "2026-12-10T07:47:54Z",
-          "downloadURL" : "https:\/\/github.com\/123huaiyy\/LiveContainer-Ultimate\/releases\/download\/v3.8.15.1-ultimate\/LiveContainer-SideStore-3.8.15-Ultimate-ThemeMod.ipa",
-          "localizedDescription" : "### 修复\n- 修复 SideStore 安装的外部应用无法调用内置 StikDebug 的问题：注册 `stikdebug` \/ `stikjit` URL Scheme，支持冷启动传参及区分宿主与独立版 StikDebug；顶栏 StikDebug 默认使用前台模式（长按可切多开窗口）。\n- 修复主题美化版在搜索状态下先收起输入法再关闭搜索时，顶部搜索\/标题区域与分类栏、应用列表布局重叠的问题。\n- 修复主题与悬浮模组后台常驻定时器、默认特效\/实时模糊导致的发热与掉电问题。\n- 修复内置 JIT 调试传输断线死循环、RunLoop 退出及包装 URL 解析问题。\n\n### 新增与调整\n- 内置模块更新至 `LCAnimeTheme v1.4.1` 与 `LCModHub v1.6.2`，默认采用低负载极简桌面网格布局与轻量半透明悬浮入口（特效可在主题设置中自行打开）。\n- 更新 `SHA256SUMS.txt` 与双版本构建校验（`Ultimate` 纯净三合一 + `Ultimate-ThemeMod` 美化模组三合一）。",
-          "sha256" : "898d2a921aa41c4055ab04f9f3b28b31ee737dd52fdd19d153367b9658ce107f",
-          "size" : 79903596,
-          "version" : "3.8.15.1-ultimate"
-        },
-        {
-          "date" : "2026-12-06T17:26:08Z",
-          "downloadURL" : "https:\/\/github.com\/123huaiyy\/LiveContainer-Ultimate\/releases\/download\/v3.8.15-ultimate\/LiveContainer-SideStore-3.8.15-Ultimate-ThemeMod.ipa",
-          "localizedDescription" : "LiveContainer 3.8.15 Ultimate（纯净版 + 内置 LCAnimeTheme v1.3.9 & LCModHub v1.6.1 双版本）+ 简体中文补丁版 SideStore 0.7.0 (`6c257acf`) + 内置 StikDebug 3.2.2 \/ StikJIT 2.0.1 + 内置离线 DDI + 代理回环优先与一键覆写。\n\n### 本次 3.8.15 升级与修复亮点\n1. **同步升级上游 LiveContainer 3.8.15 (`5e25b29`)**：\n   - 切换苹果原生 `Security.framework` + `SwiftASN1` 签名器，彻底移除旧版 `ZSign.dylib` 与 `OpenSSL.xcframework`（包体精简近 2 MB，签名与证书校验更原生）；\n   - 内置 SideStore 底部信息栏新增显示当前设备型号；\n   - 手动导入证书时增加 Team ID 匹配校验。\n2. **同步升级内置 SideStore 至 `6c257acf`**：\n   - 合并上游 `iloader` 配对文件自动迁移与兼容性修复（#1799 \/ #1810）及 URL Scheme 下载 IPA 时的 Bundle ID 校验修复；\n   - 完整保留 `SideSign` 三项内存权限保留补丁、免费账号 Portal 两级回退、一键 `refreshall` 与原生 `ibtool` 编译简体中文汉化。\n3. **完整包含近期体验与 JIT 修复**：\n   - **未开 LocalDevVPN 底部液态玻璃 Tab 零卡顿**：拆分无网络探测的轻量接口，设置页 `NavigationLink` 全面懒加载，回环探测与配对状态完全后台异步化；\n   - **模拟器内检测不到内置 StikDebug \/ JIT 无法开启修复**：修复客体进程替换 `NSBundle.mainBundle` 后付费证书 \/ 自定义 Bundle ID 找不到 `LiveProcess.appex` 与离线 DDI 错位问题、修复 iOS 26\/27 新进程误注入 `hasTXM() == false`、补齐多任务转发宿主执行 \/ 旧版 `openURL:` \/ 宽泛协议参数 \/ 防重复 `vAttach` 保护，并扩展主流模拟器自动脚本匹配。\n\n### SHA-256 校验值\n```text\n176e792a41d349b16eb1a310a3cf789504f574545fb695afb8b6c99726a196a5  LiveContainer-SideStore-3.8.15-Ultimate.ipa\nc306a5093c61380a2e24165be4343ca56162ccffc949a564db76a5f58a6f7297  LiveContainer-SideStore-3.8.15-Ultimate-ThemeMod.ipa\n```",
-          "sha256" : "c306a5093c61380a2e24165be4343ca56162ccffc949a564db76a5f58a6f7297",
-          "size" : 79858732,
-          "version" : "3.8.15-ultimate"
-        },
-        {
-          "date" : "2026-12-06T16:29:19Z",
-          "downloadURL" : "https:\/\/github.com\/123huaiyy\/LiveContainer-Ultimate\/releases\/download\/v3.8.14-ultimate\/LiveContainer-SideStore-3.8.14-Ultimate-ThemeMod.ipa",
-          "localizedDescription" : "LiveContainer 3.8.14 Ultimate（纯净版 + 内置 LCAnimeTheme v1.3.9 & LCModHub v1.6.1 双版本）+ 简体中文补丁版 SideStore 0.7.0 + 内置 StikDebug 3.2.2 \/ StikJIT 2.0.1 + 内置离线 DDI + 代理回环优先与一键覆写。\n\n### 本次更新亮点（Commit 2157972）\n1. **修复未开 LocalDevVPN 时底部液态玻璃 Tab 严重卡顿**：\n   - 拆分无网络阻塞的 `inspectHostEntitlementsAndMemoryFast` 与独立回环探测接口；\n   - `LCSettingsView` 所有 `NavigationLink` 目标页改为懒加载，配对状态与诊断快照全面后台异步化，切 Tab 零主线程阻塞。\n2. **修复模拟器内检测不到内置 StikDebug \/ JIT 无法正常开启**：\n   - 修复客体模拟器替换 `NSBundle.mainBundle` 后找不到 `LiveProcess.appex`（尤其是付费开发者证书 \/ 自定义 Bundle ID 签名）及离线 DDI \/ 描述文件读取错位问题；\n   - 修复首次安装默认 JIT 引擎不一致导致跳过模拟器脚本自动匹配的问题；\n   - 修复新 `LiveProcess` 进程中未先探测 TXM 即向 `universal.js` \/ `legacy.js` 注入 `hasTXM() == false` 导致 iOS 26\/27 TXM 模拟器无法保持断点监听的问题；\n   - 补齐多任务模式（`LiveProcess` 转发至宿主 LiveContainer）、旧版 1 参数 `openURL:`、`enableJIT` \/ 裸 `stikdebug:\/\/` \/ `script=` 参数拦截、防重复 `vAttach` 冲突保护，以及未装外置 StikDebug 时的无缝内置兜底；\n   - 扩展模拟器名称与 Bundle ID 多级自动脚本匹配（MeloNX、DolphiniOS、Manic EMU、Folium、Cytrus、Azahar、Provenance、RetroArch、PPSSPP、Flycast、UTM、ARMSX2、Amethyst\/PojavLauncher 等）。\n\n### SHA-256 校验值\n```text\ne994da24ca25f583f41ebf3df502a7a834476b3d31880e40e714e8ebd36dcfd4  LiveContainer-SideStore-3.8.14-Ultimate.ipa\n98958e73ca6f1c7953d3f01ee172751554dbcebc78392d572dc79ff7e6d09ada  LiveContainer-SideStore-3.8.14-Ultimate-ThemeMod.ipa\n```",
-          "sha256" : "98958e73ca6f1c7953d3f01ee172751554dbcebc78392d572dc79ff7e6d09ada",
-          "size" : 81829905,
-          "version" : "3.8.14-ultimate"
         }
       ]
     },
@@ -675,6 +675,14 @@
       "subtitle" : "微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱",
       "tintColor" : "1F6FEB",
       "versions" : [
+        {
+          "date" : "2026-12-31T08:22:18Z",
+          "downloadURL" : "https:\/\/github.com\/huami1314\/WCLab\/releases\/download\/v2.0.6\/WCLab_2.0.6.ipa",
+          "localizedDescription" : "- 新增：实验配置里的「恢复官方配置」——灰度改乱后，一键删除微信下发的实验缓存，让微信重新拉取；删除前自动备份，免打扰设置不受影响\n- 说明：操作前请先彻底退出微信；重新下发的时间由微信服务器决定，不一定立刻恢复",
+          "sha256" : "3b75ba9a8648f979f6c32844c1c357cc1a65bd28c6f99c975c1eb6b6003932e7",
+          "size" : 1164982,
+          "version" : "2.0.6"
+        },
         {
           "date" : "2026-12-16T08:43:18Z",
           "downloadURL" : "https:\/\/github.com\/huami1314\/WCLab\/releases\/download\/v2.0.5\/WCLab_2.0.5.ipa",
@@ -746,14 +754,6 @@
           "sha256" : "f31da1030f926cbc0b84b0ca4b11893546c767337761e83d073a957fe2232ecb",
           "size" : 575001,
           "version" : "1.0.2"
-        },
-        {
-          "date" : "2026-12-06T09:04:53Z",
-          "downloadURL" : "https:\/\/github.com\/huami1314\/WCLab\/releases\/download\/v1.0.0\/WCLab_1.0.0.ipa",
-          "localizedDescription" : "WCLab v1.0.0",
-          "sha256" : "3f10302ffc241a4186da9a159b43c8125252516f9061171f508a9bd217d7d82d",
-          "size" : 561265,
-          "version" : "1.0.0"
         }
       ]
     },
@@ -863,9 +863,9 @@
   "featuredApps" : [
     "local.123huaiyy\/livecontainer-ultimate",
     "local.huami1314\/facet",
+    "local.huami1314\/wclab",
     "local.vincentgan260\/glassforslabs",
-    "local.kolbicz\/wqfiles",
-    "io.nekohasekai.swipt"
+    "local.kolbicz\/wqfiles"
   ],
   "headerURL" : "https:\/\/raw.githubusercontent.com\/iLuxb\/Alxa\/main\/source-header.png",
   "iconURL" : "https:\/\/raw.githubusercontent.com\/iLuxb\/Alxa\/main\/client\/ios\/AltBridge\/Assets.xcassets\/AppIcon.appiconset\/icon-light.png",
